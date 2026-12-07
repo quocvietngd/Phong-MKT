@@ -1,12 +1,12 @@
 # Đối thủ cạnh tranh
-> Chủ sở hữu: Khôi (chien-luoc). Cập nhật kèm ngày.
+> Chủ sở hữu: Cú Thông Thái (chien-luoc). Cập nhật kèm ngày.
 > Nguồn chi tiết và link: `cong-viec/chien-luoc/2026-12-07-nen-tang-chien-luoc-nora-care.md` (mục 2, 7). Dữ liệu chủ yếu từ trang xếp hạng (toplist/mytour) và trang chính thức qua kết quả tìm kiếm. **Chưa vào trực tiếp được fanpage/website đối thủ; giá cần kiểm tra lại.**
 
 | Đối thủ | Định vị | Giá | Kênh chính | Điểm mạnh | Điểm yếu | Cập nhật |
 |---|---|---|---|---|---|---|
 | Mama Maia Spa (HN, Cầu Giấy; maiaspacare.vn) | Spa chăm bầu/sau sinh "hàng đầu Hà Nội". Tự nhận phục vụ hơn 300.000 mẹ (chưa kiểm chứng) | Từ 99.000đ/buổi bầu | Website, trang xếp hạng | Nhận diện cao, giá vào cửa rất thấp | Bán bằng giá. Không rõ yếu tố y khoa. Thông tin mâu thuẫn (spa hay dịch vụ tại nhà) | 2026-12-07 |
 | EvaCare (HN + HCM + tỉnh, ≥9 chi nhánh) | Chuỗi spa massage bầu/sau sinh/tắm bé, liệu trình "từ Nhật Bản" | Chưa tìm được | Chuỗi cơ sở, trang xếp hạng | Quy mô chuỗi, có mặt ở cả 2 thành phố | Hình ảnh spa đại trà, không nhấn vào bác sĩ | 2026-12-07 |
-| Care With Love (TP.HCM, ~6 cơ sở) | Chăm mẹ và bé tại nhà: tắm bé (vệ sinh rốn, massage, hơ lá trầu), chăm bé theo giờ, mẹ bầu/sau sinh | Có bảng giá công khai trên web (Khôi chưa xem được); nhiều combo, khuyến mãi | Website, trang xếp hạng | **Danh mục gần Nora nhất**, giá minh bạch | Không thấy yếu tố bác sĩ. Chỉ ở TP.HCM | 2026-12-07 |
+| Care With Love (TP.HCM, ~6 cơ sở) | Chăm mẹ và bé tại nhà: tắm bé (vệ sinh rốn, massage, hơ lá trầu), chăm bé theo giờ, mẹ bầu/sau sinh | Có bảng giá công khai trên web (Cú Thông Thái chưa xem được); nhiều combo, khuyến mãi | Website, trang xếp hạng | **Danh mục gần Nora nhất**, giá minh bạch | Không thấy yếu tố bác sĩ. Chỉ ở TP.HCM | 2026-12-07 |
 | Vinmec – VinNest (bệnh viện) | Ở cữ toàn diện 3/5/7/15 ngày, chăm bé 24/24, phòng riêng | Không công bố | Website Vinmec, gói thai sản | Thương hiệu y khoa mạnh, có sẵn khách sinh tại viện | Phải ở viện, ngắn ngày. Không theo được mẹ và bé về nhà | 2026-12-07 |
 | FV Healthcare at Home (TP.HCM) | Chăm sóc mẹ và bé tại nhà do bệnh viện quốc tế làm | 5 lần ~4,44–5,94 triệu, tức ~0,9–1,2 triệu/lần (bảng giá 02/2023, khu vực 3) | Website FV | Uy tín y khoa. **Giá ngang Nora**, là mốc so sánh tốt | Thiên về thủ thuật y tế (vết thương, cắt chỉ). Ít thư giãn, đẹp, tâm lý. Không có bảo mẫu | 2026-12-07 |
 | Trung tâm ở cữ BVĐK Hồng Ngọc (HN) | "An toàn chuẩn y khoa, nghỉ dưỡng chuẩn khách sạn", 18 phòng, y tế 24/24 | Chưa công bố | Báo chí | Đánh đúng nhóm khách cao cấp | Ít phòng, phải rời nhà. Chưa xác nhận đã khai trương (dự kiến 5/9/2026) | 2026-12-07 |

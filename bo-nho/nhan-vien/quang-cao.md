@@ -1,5 +1,5 @@
-# Sổ tay của Dũng — Performance Ads
-> Chỉ Dũng ghi vào tệp này (Quân ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
+# Sổ tay của Cáo Tinh Ranh — Performance Ads
+> Chỉ Cáo Tinh Ranh ghi vào tệp này (Sói Đầu Đàn ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
 
 ## Phản hồi từ Giám đốc (luôn áp dụng)
 (chưa có)

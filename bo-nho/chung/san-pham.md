@@ -1,5 +1,5 @@
 # Sản phẩm / Dịch vụ
-> Chủ sở hữu: Quân. Cập nhật: 2026-12-07
+> Chủ sở hữu: Sói Đầu Đàn. Cập nhật: 2026-12-07
 > Nguồn: `tai-lieu/bang-gia/bang-gia-dich-vu-nora-care.pdf` (3 gói chăm sóc) và `tai-lieu/bang-gia/bang-gia-bao-mau-nora-care.pdf` (bảo mẫu — **bản áp dụng**, thay cho bảng bảo mẫu trong file thứ nhất).
 > Đơn vị: VNĐ / buổi. Cột "10/30/60 buổi" là giá mỗi buổi khi mua liệu trình đủ số buổi đó.
 

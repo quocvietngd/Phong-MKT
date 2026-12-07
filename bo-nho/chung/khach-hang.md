@@ -1,12 +1,12 @@
 # Khách hàng mục tiêu & Insight
-> Chủ sở hữu: Khôi (chien-luoc). Cập nhật kèm ngày.
+> Chủ sở hữu: Cú Thông Thái (chien-luoc). Cập nhật kèm ngày.
 
-## Thông tin gốc từ Giám đốc (Quân ghi thay — 2026-12-07)
+## Thông tin gốc từ Giám đốc (Sói Đầu Đàn ghi thay — 2026-12-07)
 - **Nữ**, khả năng chi trả cao (thu nhập cao), độ tuổi **25–45**.
 - Nhóm nhu cầu: mẹ bầu, mẹ sau sinh, mẹ có trẻ sơ sinh.
 - Khu vực: Hà Nội, TP. Hồ Chí Minh.
 
-## Chân dung khách hàng (persona) — Khôi, 2026-12-07
+## Chân dung khách hàng (persona) — Cú Thông Thái, 2026-12-07
 > Trạng thái: **[Giả định]**, chưa xác thực bằng dữ liệu khách thật. Chi tiết đầy đủ ở `cong-viec/chien-luoc/2026-12-07-nen-tang-chien-luoc-nora-care.md` (mục 3).
 > Thứ tự ưu tiên: **P2 > P1 > P4 > P3**
 

@@ -1,5 +1,5 @@
-# Sổ tay của Mai — Data & Báo cáo
-> Chỉ Mai ghi vào tệp này (Quân ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
+# Sổ tay của Sóc Tỉ Mỉ — Data & Báo cáo
+> Chỉ Sóc Tỉ Mỉ ghi vào tệp này (Sói Đầu Đàn ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
 
 ## Phản hồi từ Giám đốc (luôn áp dụng)
 (chưa có)

@@ -1,5 +1,5 @@
-# Sổ tay của Lan — Content Writer
-> Chỉ Lan ghi vào tệp này (Quân ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
+# Sổ tay của Sơn Ca Mơ Mộng — Content Writer
+> Chỉ Sơn Ca Mơ Mộng ghi vào tệp này (Sói Đầu Đàn ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
 
 ## Phản hồi từ Giám đốc (luôn áp dụng)
 (chưa có)

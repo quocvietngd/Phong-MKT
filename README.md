@@ -4,14 +4,14 @@ Mỗi vị trí trong phòng là một agent (nhân viên) có vai trò, tính c
 
 | Nhân viên | Vị trí |
 |---|---|
-| Quân | Trưởng phòng, nhận việc và điều phối (phiên Claude chính) |
-| Khôi | Chiến lược & Insight |
-| Lan | Content Writer |
-| Tú | Creative / Thiết kế |
-| Hà | Social Media |
-| Dũng | Performance Ads |
-| Phong | SEO |
-| Mai | Data & Báo cáo |
+| Sói Đầu Đàn | Trưởng phòng, nhận việc và điều phối (phiên Claude chính) |
+| Cú Thông Thái | Chiến lược & Insight |
+| Sơn Ca Mơ Mộng | Content Writer |
+| Công Điệu Đà | Creative / Thiết kế |
+| Thỏ Tinh Nghịch | Social Media |
+| Cáo Tinh Ranh | Performance Ads |
+| Rùa Kiên Nhẫn | SEO |
+| Sóc Tỉ Mỉ | Data & Báo cáo |
 
 - Quy tắc vận hành: [CLAUDE.md](CLAUDE.md)
 - Hồ sơ nhân viên: [.claude/agents/](.claude/agents/)
@@ -19,4 +19,4 @@ Mỗi vị trí trong phòng là một agent (nhân viên) có vai trò, tính c
 - Sản phẩm công việc: [cong-viec/](cong-viec/)
 
 ## Cách giao việc
-Chỉ cần nói với Trưởng phòng, ví dụ: *"Lên kế hoạch ra mắt sản phẩm X tháng 1"* hoặc *"Nhờ Lan viết 3 caption Facebook cho chương trình Tết"*. Trưởng phòng sẽ tự chia việc cho đúng người.
+Chỉ cần nói với Trưởng phòng, ví dụ: *"Lên kế hoạch ra mắt sản phẩm X tháng 1"* hoặc *"Nhờ Sơn Ca Mơ Mộng viết 3 caption Facebook cho chương trình Tết"*. Trưởng phòng sẽ tự chia việc cho đúng người.

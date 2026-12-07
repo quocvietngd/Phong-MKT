@@ -1,12 +1,12 @@
-# Sổ tay của Khôi — Chiến lược & Insight
-> Chỉ Khôi ghi vào tệp này (Quân ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
+# Sổ tay của Cú Thông Thái — Chiến lược & Insight
+> Chỉ Cú Thông Thái ghi vào tệp này (Sói Đầu Đàn ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
 
 ## Phản hồi từ Giám đốc (luôn áp dụng)
 (chưa có)
 
 ## Điều đã học / cách làm hiệu quả
 - 2026-12-07: Giá Nora ở tầng cao (gói mẹ 500.000–1.200.000đ/buổi). Luôn so với **bệnh viện** (FV ~0,9–1,2 triệu/lần), không so với spa (~100.000–300.000đ). Mọi đề xuất phải giữ khung so sánh này.
-- 2026-12-07: Trong phiên làm việc, WebFetch bị chặn với toplist.vn, tienphong.vn (lỗi DNS). Chỉ dùng được WebSearch. Muốn xem fanpage/bảng giá đối thủ cần Quân hoặc Giám đốc hỗ trợ (chụp màn hình, hỏi giá ẩn danh).
+- 2026-12-07: Trong phiên làm việc, WebFetch bị chặn với toplist.vn, tienphong.vn (lỗi DNS). Chỉ dùng được WebSearch. Muốn xem fanpage/bảng giá đối thủ cần Sói Đầu Đàn hoặc Giám đốc hỗ trợ (chụp màn hình, hỏi giá ẩn danh).
 - 2026-12-07: Dữ liệu giá ngành mẹ và bé công khai rất ít, chủ yếu từ trang xếp hạng mang tính quảng cáo. Luôn ghi độ tin cậy của từng con số.
 - 2026-12-07: Lưu ý tuân thủ: chưa dùng "chuẩn y khoa", "điều trị" cho đến khi Giám đốc xác nhận giấy phép và chứng chỉ hành nghề.
 
