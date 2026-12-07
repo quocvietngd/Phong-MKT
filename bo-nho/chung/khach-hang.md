@@ -2,7 +2,8 @@
 > Chủ sở hữu: Khôi (chien-luoc). Cập nhật kèm ngày.
 
 ## Thông tin gốc từ Giám đốc (Quân ghi thay — 2026-12-07)
-- Khách hàng có khả năng chi trả cao (thu nhập cao), độ tuổi **25–45**.
+- **Nữ**, khả năng chi trả cao (thu nhập cao), độ tuổi **25–45**.
+- Nhóm nhu cầu: mẹ bầu, mẹ sau sinh, mẹ có trẻ sơ sinh.
 - Khu vực: Hà Nội, TP. Hồ Chí Minh.
 
 ## Chân dung khách hàng (persona)

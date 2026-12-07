@@ -3,8 +3,8 @@
 > Cập nhật lần cuối: 2026-12-07
 
 ## Thông tin doanh nghiệp
-- Tên thương hiệu: **ONHUB**
-- Lĩnh vực / ngành: Thẩm mỹ (làm đẹp, chăm sóc khuôn mặt)
+- Tên thương hiệu: **Nora Care**
+- Lĩnh vực / ngành: Dịch vụ chăm sóc mẹ và bé
 - Thị trường / khu vực: **Hà Nội** và **TP. Hồ Chí Minh**
 - Kênh đang dùng: Facebook, TikTok, Threads, Instagram, Google
 - Link website / fanpage: (chưa có)
@@ -16,15 +16,17 @@
 (chưa có — Khôi đề xuất, Giám đốc chốt)
 
 ## Giọng văn (tone of voice)
-- Xưng hô với khách hàng: **"anh/chị"**. Thương hiệu tự xưng: (chưa chốt, ví dụ "ONHUB" hoặc "em")
-- Tính cách giọng văn: (chưa chốt) — phù hợp khách hàng 25–45 tuổi, thu nhập cao: lịch sự, tinh tế, đáng tin cậy, không phô trương
+- Xưng hô với khách hàng: **"anh/chị"**. Thương hiệu tự xưng: (chưa chốt, ví dụ "Nora Care" hoặc "em")
+- Tính cách giọng văn: (chưa chốt) — phù hợp phụ nữ 25–45 tuổi, thu nhập cao, đang mang thai hoặc có con nhỏ: ấm áp, tận tâm, chuyên nghiệp, đáng tin cậy, tinh tế, không gây lo lắng
 - Từ/cách nói NÊN dùng: (chưa có)
 - Từ/cách nói CẤM dùng: (chưa có)
 
-## Lưu ý tuân thủ ngành thẩm mỹ (Quân ghi — cần Giám đốc/pháp lý xác nhận chi tiết)
-- Không cam kết kết quả tuyệt đối ("100%", "vĩnh viễn", "không đau tuyệt đối", "trẻ ra 10 tuổi"...).
-- Nội dung quảng cáo dịch vụ thẩm mỹ tại Việt Nam phải tuân thủ quy định quảng cáo dịch vụ y tế/thẩm mỹ. Kiểm tra giấy phép và nội dung đã được phép trước khi chạy.
-- Meta, TikTok và Google Ads hạn chế ảnh trước/sau, nội dung nhắm vào ngoại hình tiêu cực và cách nói "bạn có bị...". Dũng và Lan phải lưu ý khi làm quảng cáo.
+## Lưu ý tuân thủ ngành chăm sóc sức khỏe mẹ & bé (Quân ghi — cần Giám đốc/pháp lý xác nhận chi tiết)
+- Không cam kết kết quả tuyệt đối, không tuyên bố chữa bệnh, không đưa lời khuyên y khoa thay bác sĩ.
+- Không dùng nỗi sợ để bán hàng (dọa về biến chứng, sức khỏe của bé...).
+- Hình ảnh, video có mẹ và bé phải có sự đồng ý của gia đình. Không công khai thông tin cá nhân của khách hàng.
+- Quảng cáo dịch vụ liên quan sức khỏe bị Meta, TikTok và Google hạn chế. Dũng và Lan phải kiểm tra chính sách trước khi chạy.
+- Nêu chuyên môn của đội ngũ (bác sĩ, nữ hộ sinh, điều dưỡng) chỉ khi có thật và đúng bằng cấp.
 
 ## Nhận diện hình ảnh
 - Logo: (chưa có)
