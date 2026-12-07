@@ -7,7 +7,9 @@
 - Lĩnh vực / ngành: Dịch vụ chăm sóc mẹ và bé
 - Thị trường / khu vực: **Hà Nội** và **TP. Hồ Chí Minh**
 - Kênh đang dùng: Facebook, TikTok, Threads, Instagram, Google
-- Link website / fanpage: (chưa có)
+- Website: https://noracare.vn
+- Fanpage Facebook: https://www.facebook.com/noracare.vn
+- Link TikTok, Instagram, Threads: (chưa có)
 
 ## Sứ mệnh, giá trị cốt lõi
 (chưa có)
@@ -16,7 +18,7 @@
 (chưa có — Khôi đề xuất, Giám đốc chốt)
 
 ## Giọng văn (tone of voice)
-- Xưng hô với khách hàng: **"anh/chị"**. Thương hiệu tự xưng: (chưa chốt, ví dụ "Nora Care" hoặc "em")
+- Xưng hô với khách hàng: **"anh/chị"**. Thương hiệu tự xưng: **"Em"** hoặc **"Nora"** (ví dụ: "Nora xin chào anh/chị", "Em gửi anh/chị...")
 - Tính cách giọng văn: (chưa chốt) — phù hợp phụ nữ 25–45 tuổi, thu nhập cao, đang mang thai hoặc có con nhỏ: ấm áp, tận tâm, chuyên nghiệp, đáng tin cậy, tinh tế, không gây lo lắng
 - Từ/cách nói NÊN dùng: (chưa có)
 - Từ/cách nói CẤM dùng: (chưa có)

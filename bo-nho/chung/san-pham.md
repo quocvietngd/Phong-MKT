@@ -21,5 +21,7 @@
 - Khuyến mãi đang chạy: (không có)
 
 ## Hình thức phục vụ
-- Tại nhà / tại cơ sở: (chưa có)
-- Đội ngũ chuyên môn: (chưa có)
+- **Cả tại nhà và tại cơ sở**
+- Đội ngũ chuyên môn: **bác sĩ, điều dưỡng, kỹ thuật viên**
+
+> Bảng giá chi tiết: Giám đốc sẽ gửi (đang chờ). Chưa có thì ghi `[cần xác nhận giá]`, không tự bịa giá.
