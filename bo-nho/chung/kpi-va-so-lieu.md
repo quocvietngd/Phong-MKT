@@ -42,3 +42,10 @@
 | Tỷ lệ sinh mổ | cả nước 37% (2022); nhóm giàu nhất 44,2%, cơ sở tư 48,6% (2020–21) | | | Bộ Y tế; SDGCW/MICS6 |
 
 **Ước tính quy mô (kịch bản cơ sở, HN+HCM, /năm):** TAM ~7.913 tỷ (trần lý thuyết) · SAM ~111 tỷ (khoảng 25–299 tỷ) · SOM 12 tháng đầu ~2,22 tỷ (~185 triệu/tháng, ~371 lượt mua). Bảo mẫu chiếm ~44% SAM, sau sinh ~27%.
+
+## KPI bổ sung đề xuất (Cú Thông Thái — 2026-12-07, chờ Giám đốc duyệt)
+| Chỉ số | Công thức | Ghi chú |
+|---|---|---|
+| Tỷ lệ đơn bảo mẫu bị từ chối vì hết người | Đơn từ chối / tổng yêu cầu bảo mẫu | Điều kiện tăng ngân sách bảo mẫu: người sẵn sàng ≥ đơn dự kiến × 1,3 |
+| Cơ cấu doanh số theo dòng / cấp / số buổi | Doanh thu từng nhóm / tổng | Dữ liệu cho quyết định giữ hay bỏ cấp Cơ bản |
+| Tỷ lệ "Buổi đầu an tâm" chuyển sang mua gói | Khách mua gói trong 7 ngày / khách buổi đầu | Chỉ áp dụng nếu Giám đốc duyệt SP1 |

@@ -70,7 +70,14 @@ Thông điệp bảng giá: *"Thuê càng nhiều tiếng — giá mỗi tiếng
 - Gói 24h (2.500.000đ) đã gồm mọi ca, không phát sinh phụ phí.
 - Ăn ở cho bảo mẫu ở lại qua đêm: tính riêng theo thỏa thuận.
 
+## Lưu ý vận hành giá (Sói Đầu Đàn ghi — 2026-12-07, theo phân tích của Cú Thông Thái)
+- **Trang 2 của file `bang-gia-dich-vu-nora-care.pdf` có bảng bảo mẫu CŨ** (2 tiếng 250k, phụ thu Chủ nhật +50k...), mâu thuẫn với bảng áp dụng. **Không gửi trang này cho khách.** Chỉ dùng `bang-gia-bao-mau-nora-care.pdf`.
+- Chưa rõ: ca ngày 12 tiếng vượt khung 08–18 có tính phụ phí ca tối không; gói 24h là 1 người hay 2 người luân phiên.
+- Gói 24h (2,5 triệu) đang rẻ hơn ca ngày 10h + ca đêm 10h (2,8 triệu). Chờ Giám đốc quyết (Q3).
+
 ## Chưa có (cần Giám đốc bổ sung)
+- Chính sách hủy / bảo lưu / chuyển đổi / chuyển nhượng gói
+- Phạm vi phục vụ tại nhà (danh sách quận), phí ngoài phạm vi
 - Chi tiết từng bước quy trình trong mỗi gói
 - Điểm khác biệt (USP) so với đối thủ
 - Khuyến mãi đang chạy
