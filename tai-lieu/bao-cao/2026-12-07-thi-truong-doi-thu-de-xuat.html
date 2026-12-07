@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nora Care: thị trường và đề xuất</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work document for the director: conclusion first, calm, every decision and caveat kept
+   IDEA a Nora Care printed brief, same plum and blush as the price list
+   PICTURE positioning map, price per session × perceived medical expertise, Nora's move upward
+   COLOUR blush ground, plum ink and accent, peach for Nora's target; deep plum at night
+   TYPE Cormorant Garamond titles + Be Vietnam Pro text
+   LAYOUT first screen: finding and 4 key points beside the map; then sections in full-width bands */
+:root{color-scheme:light dark;--bg:light-dark(#fff8f6,#1f1117);--band:light-dark(#fdeeec,#2a1720);--ink:light-dark(#2e1620,#f6e6e8);--mute:light-dark(#6e5059,#c7a9b1);--plum:light-dark(#a8425f,#e58aa5);--peach:light-dark(#d9714f,#f0a487);--rule:light-dark(#efd3cf,#43283a);--card:light-dark(#ffffff,#291620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.alt{background:var(--band)}
+h1{font:600 clamp(32px,4.4vw,50px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}
+h2{font:600 clamp(26px,3vw,34px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+.meta{color:var(--mute);font-size:14px}
+.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:start}
+.keys{list-style:none;padding:0;margin:16px 0 0}
+.keys li{padding:10px 0;border-top:1px solid var(--rule)}
+.keys b{color:var(--plum)}
+.fig{position:relative;min-height:420px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px "Be Vietnam Pro",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.nav{display:flex;gap:6px 18px;flex-wrap:wrap;overflow-x:auto;font-size:15px;padding:12px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.nav a{color:var(--plum);text-decoration:none;flex:none}
+.nav a:hover{text-decoration:underline}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px;margin:12px 0 20px}
+.stat{background:var(--card);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font:600 clamp(26px,3vw,34px)/1.1 "Cormorant Garamond",serif;color:var(--plum);white-space:nowrap}
+.stat span{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.bars .row{display:grid;grid-template-columns:9em minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:6px 0}
+.bars .track{height:16px;background:var(--rule);border-radius:8px;overflow:hidden}
+.bars .bar{height:100%;background:var(--plum);border-radius:8px}
+.bars .bar.p{background:var(--peach)}
+.bars .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.p0{background:var(--plum);color:var(--bg)}.p1{background:var(--peach);color:var(--bg)}.p2{background:var(--rule);color:var(--ink)}
+.gd{color:var(--plum);font-weight:600;white-space:nowrap}
+.issues{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px}
+.issue{background:var(--card);border-radius:14px;padding:14px 16px}
+.issue h3{margin:0 0 6px}
+.issue p{margin:0;font-size:15px}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.phase{background:var(--card);border-radius:14px;padding:16px}
+.phase h3{margin:0}
+.phase .when{color:var(--mute);font-size:14px;margin-bottom:8px}
+.phase ul{margin:6px 0 10px;padding-left:18px;font-size:15px}
+.mix{display:flex;height:22px;border-radius:6px;overflow:hidden;margin-top:4px}
+.mix span{display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;white-space:nowrap;overflow:hidden}
+.legend{font-size:13px;color:var(--mute);margin-top:6px}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.first,.two{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:minmax(0,1fr)}.fig{min-height:360px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;flex:none;max-width:40%}.bars .row{grid-template-columns:7em minmax(0,1fr) 4.5em}}
+</style>
+</head>
+<body>
+<section class="band">
+ <div class="in first">
+  <div>
+   <p class="meta">Báo cáo Phòng Marketing gửi Giám đốc · 07/12/2026 · Cú Thông Thái (chiến lược) và Sóc Tỉ Mỉ (số liệu), Sói Đầu Đàn tổng hợp</p>
+   <h1>Nora không cần giảm giá. Nora cần chứng minh chuyên môn và bán dễ hơn.</h1>
+   <p>Giá Nora cao hơn các đơn vị tầm trung 1,3–1,8 lần nhưng khách chưa thấy bằng chứng chuyên môn. Đó là vị trí bất lợi nhất trên bản đồ thị trường. Đường đi đúng là đi lên (công bố hồ sơ đội ngũ, giấy phép), không phải sang trái (giảm giá).</p>
+   <ul class="keys">
+    <li><b>Thị trường Nora với tới được:</b> khoảng 111 tỷ đồng/năm ở Hà Nội và TP.HCM. Mục tiêu năm đầu khoảng 185 triệu/tháng.</li>
+    <li><b>Bảo mẫu là dòng lớn nhất</b> (khoảng 44% thị trường). Mẹ sau sinh vẫn là mũi nhọn thương hiệu.</li>
+    <li><b>Bảng giá đang gây hại:</b> 36 mức giá, giá lẻ của bé quá cao, gói bảo mẫu 24 giờ rẻ hơn ca ngày cộng ca đêm, bảng bảo mẫu cũ vẫn lưu hành.</li>
+    <li><b>Cần Giám đốc quyết 11 việc.</b> Ba việc rất gấp: hồ sơ chuyên môn, chính sách bảo lưu gói, gói bảo mẫu 24 giờ.</li>
+   </ul>
+  </div>
+  <div>
+   <div class="fig" id="mapfig"><svg id="map" role="img" aria-label="Bản đồ định vị: giá mỗi buổi so với mức chuyên môn y tế khách cảm nhận"></svg></div>
+   <p class="cap">Bản đồ định vị. Trục ngang: giá mỗi buổi chăm sóc mẹ (hoặc giá tham khảo). Trục dọc: mức chuyên môn y tế khách cảm nhận, ước lượng định tính của Cú Thông Thái. Giá đối thủ lấy từ kết quả tìm kiếm, chưa kiểm chứng.</p>
+  </div>
+ </div>
+</section>
+<nav class="nav scroll" aria-label="Mục lục"><a href="#thi-truong">Thị trường</a><a href="#noi-tai">Nội tại</a><a href="#doi-thu">Đối thủ</a><a href="#de-xuat">Đề xuất</a><a href="#lo-trinh">Lộ trình</a><a href="#quyet-dinh">Cần Giám đốc quyết</a><a href="#gioi-han">Giới hạn dữ liệu</a></nav>
+
+<section class="band" id="thi-truong">
+ <div class="in">
+  <h2>Thị trường đủ lớn cho Nora, nhưng nhóm trả nổi giá Nora chỉ khoảng 13–15% số gia đình</h2>
+  <div class="stats">
+   <div class="stat"><b>160–190 nghìn</b><span>ca sinh mỗi năm ở 2 thành phố (Hà Nội 83.908 năm 2025)</span></div>
+   <div class="stat"><b>~111 tỷ/năm</b><span>thị trường Nora với tới được, kịch bản cơ sở (thận trọng 25, lạc quan 299)</span></div>
+   <div class="stat"><b>~185 triệu/tháng</b><span>mục tiêu năm đầu, khoảng 31 khách mới mỗi tháng</span></div>
+   <div class="stat"><b>~46 triệu/tháng</b><span>ngân sách marketing tương ứng ở mức 25% doanh thu</span></div>
+  </div>
+  <div class="two">
+   <div>
+    <h3>Thị trường với tới được, chia theo dòng (tỷ đồng/năm)</h3>
+    <div class="bars" id="sam"></div>
+    <p class="note">Số của Sóc Tỉ Mỉ. Các tỷ lệ thâm nhập và mua gói đều là giả định, cần số bán hàng thật 2–3 tháng để hiệu chỉnh.</p>
+   </div>
+   <div>
+    <h3>Tín hiệu đáng chú ý</h3>
+    <ul>
+     <li>Mẹ sinh con trung bình ở tuổi 29,6 (Hà Nội) và 30 (TP.HCM).</li>
+     <li>40–50% khách mục tiêu có thể sinh mổ (nhóm giàu nhất 44,2%, cơ sở tư 48,6%). Đây là cơ hội cho gói chăm sóc mẹ sinh mổ, nếu giấy phép cho phép.</li>
+     <li>Luật Dân số 2025 (hiệu lực 1/7/2026): mẹ sinh con thứ hai nghỉ 7 tháng, bố nghỉ 10 ngày. Nhu cầu bảo mẫu dời sang tháng thứ 7.</li>
+     <li>Mùa đông Hà Nội tăng nhu cầu tắm bé tại nhà (giả định). Tết khan bảo mẫu, giá tăng.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="noi-tai">
+ <div class="in">
+  <h2>Bậc giá theo cấp gói thiết kế tốt; bốn chỗ hở nằm ở cách bán</h2>
+  <p>Lên từ Nâng cao lên Cao cấp chỉ thêm 100.000đ mà được thêm 30 phút, nên bảng giá tự đẩy khách lên gói cao. Nên giữ. Các vấn đề:</p>
+  <div class="issues">
+   <div class="issue"><h3>Quá nhiều lựa chọn</h3><p>36 mức giá cho 3 dòng chăm sóc, cộng bảng bảo mẫu và phụ phí. Khách cao cấp cần dễ chọn hơn cần rẻ.</p></div>
+   <div class="issue"><h3>Giá lẻ của bé gây mất lòng tin</h3><p>Buổi lẻ 450.000đ, gói 10 buổi chỉ 300.000đ/buổi. Người thử một buổi đánh giá Nora qua con số đắt nhất.</p></div>
+   <div class="issue"><h3>Gói bảo mẫu 24 giờ có lỗ hổng</h3><p>2,5 triệu cho 24 giờ, rẻ hơn ca ngày 10 giờ cộng ca đêm 10 giờ (2,8 triệu). Chưa ghi rõ 1 hay 2 người: một người thức 24 giờ với trẻ sơ sinh là rủi ro an toàn.</p></div>
+   <div class="issue"><h3>Hai bảng giá mâu thuẫn</h3><p>Trang 2 của bảng giá chung vẫn in bảng bảo mẫu cũ. Phòng đã ghi vào bộ nhớ: không gửi trang này cho khách.</p></div>
+  </div>
+  <p class="note" style="margin-top:14px">Gói 60 buổi của mẹ khó dùng hết trong thực tế (2,5–3 buổi/tuần suốt 20 tuần). Nora cũng để một giá cho mọi quận, nên ở quận xa thời gian di chuyển ăn vào lợi nhuận.</p>
+ </div>
+</section>
+
+<section class="band" id="doi-thu">
+ <div class="in">
+  <h2>Đối thủ tầm trung rẻ hơn và đã tự nhận "chuẩn y khoa"</h2>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th>Đơn vị</th><th>Phân khúc</th><th>Giá tham khảo</th><th>Điểm cần lưu ý</th></tr></thead>
+    <tbody id="comp"></tbody>
+   </table>
+  </div>
+  <p class="note">Giá lấy qua đoạn trích kết quả tìm kiếm, nhiều nguồn không ghi ngày. Chỉ dùng làm khoảng tham khảo, không dùng cho quảng cáo so sánh. Phòng đề xuất hỏi giá ẩn danh để kiểm chứng.</p>
+ </div>
+</section>
+
+<section class="band alt" id="de-xuat">
+ <div class="in">
+  <h2>13 đề xuất sản phẩm và giá, xếp theo mức ưu tiên</h2>
+  <p><span class="tag p0">30 ngày</span> sửa nền và bắt khách đang tìm · <span class="tag p1">90 ngày</span> ra sản phẩm hành trình mẹ–bé · <span class="tag p2">6 tháng</span> tối ưu bằng dữ liệu. Mục có chữ <span class="gd">GĐ quyết</span> cần Giám đốc chốt.</p>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th>Ưu tiên</th><th>Đề xuất</th><th>Vì sao</th></tr></thead>
+    <tbody id="recs"></tbody>
+   </table>
+  </div>
+  <h3>Phòng không đề xuất</h3>
+  <ul>
+   <li>Giảm giá niêm yết gói mẹ: sẽ kéo Nora về khung so sánh với spa.</li>
+   <li>Buổi trải nghiệm 99.000–199.000đ: hút khách săn giá, không đúng nhóm khách đã chọn.</li>
+   <li>Đổi tên 3 dòng sản phẩm: chỉ thêm mô tả đi kèm.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="lo-trinh">
+ <div class="in">
+  <h2>Lộ trình 6 tháng: sửa nền trước, mở kênh mới sau</h2>
+  <div class="phases" id="phases"></div>
+  <p class="legend">Tỷ lệ ngân sách theo kênh là giả định ban đầu, Cáo Tinh Ranh sẽ chi tiết hóa. Quy tắc riêng cho bảo mẫu: chỉ tăng quảng cáo khi số bảo mẫu sẵn sàng ≥ số đơn dự kiến × 1,3.</p>
+ </div>
+</section>
+
+<section class="band alt" id="quyet-dinh">
+ <div class="in">
+  <h2>11 việc cần Giám đốc quyết, ba việc đầu rất gấp</h2>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th>Mã</th><th>Quyết định</th><th>Mức gấp</th></tr></thead>
+    <tbody id="qs"></tbody>
+   </table>
+  </div>
+  <h3>Thông tin phòng cần thêm</h3>
+  <p>Số nhân sự theo loại (bác sĩ, điều dưỡng, kỹ thuật viên, bảo mẫu) ở mỗi thành phố; số bán hàng thật (cơ cấu theo gói, tỷ lệ mua 10 buổi, giá trị mỗi khách); chi phí nhân sự mỗi buổi; tỷ lệ khách tại nhà và tại cơ sở; Nora ở TP.HCM có phục vụ Bình Dương và Vũng Tàu cũ không; đã có sổ khách hoặc CRM, GA4, pixel chưa. Xác nhận lại: ngân sách 25% là 25% doanh thu tháng.</p>
+ </div>
+</section>
+
+<section class="band" id="gioi-han">
+ <div class="in">
+  <h2>Giới hạn của báo cáo này</h2>
+  <ul>
+   <li>Môi trường làm việc chặn website noracare.vn, fanpage Nora, website đối thủ và một số trang báo, trang thống kê. Mọi số liệu lấy từ trích dẫn trong kết quả tìm kiếm, kèm đường dẫn gốc trong báo cáo chi tiết.</li>
+   <li>Số trẻ sinh cả năm của TP.HCM theo địa giới mới chưa có, mô hình dùng giả định 90.000.</li>
+   <li>Tỷ lệ thâm nhập, tỷ lệ mua gói, thị phần và biên lợi nhuận đều là giả định.</li>
+  </ul>
+  <p class="note">Báo cáo chi tiết, có nguồn: <code>cong-viec/chien-luoc/2026-12-07-phan-tich-thi-truong-noi-tai-doi-thu-de-xuat.md</code> và <code>cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md</code> trong repo Phong-MKT.</p>
+ </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SAM=[['Bảo mẫu',48.8],['Mẹ sau sinh',30.2],['Mẹ bầu',16.2],['Trẻ sơ sinh',15.7]];
+document.getElementById('sam').innerHTML=SAM.map(([k,v],i)=>`<div class="row"><span>${k}</span><div class="track"><div class="bar${i?' p':''}" style="width:${v/48.8*100}%"></div></div><span class="v">${v.toLocaleString('vi-VN')} tỷ</span></div>`).join('');
+
+const COMP=[
+ ['Care With Love','Tầm trung tại nhà, TP.HCM','496.000–589.000đ / buổi 90 phút','Tự gọi là "chuẩn y khoa"; danh mục gần Nora nhất (mẹ, bé, trông bé theo giờ), nhiều combo'],
+ ['Hà Nội Care','Tầm trung tại nhà, Hà Nội','~492.000đ / buổi 90 phút','Cạnh tranh trực tiếp ở Hà Nội'],
+ ['Momby','Tầm trung, có nữ hộ sinh','10 buổi mẹ + bé: 4 triệu','Combo mẹ + bé giá thấp'],
+ ['FV tại nhà','Bệnh viện','~490.000–590.000đ (trung tâm); 0,9–1,2 triệu (quận xa)','Uy tín y tế cao; tính giá theo vùng'],
+ ['Bảo Hà Spa','Spa cao cấp','~850.000đ / 110 phút','Ngang giá Nora nhưng là spa'],
+ ['Mama Maia','Spa đại trà','từ 99.000đ','Buổi trải nghiệm giá rất thấp'],
+ ['Trông trẻ theo giờ (app)','Bình dân','40.000–120.000đ / giờ','Nếu bán bảo mẫu tách rời, Nora sẽ bị so với nhóm này'],
+ ['Nora Care','Cao cấp tại nhà và tại cơ sở','650.000–900.000đ / buổi (gói 10 buổi)','Giá cao, chưa công bố hồ sơ chuyên môn']];
+document.getElementById('comp').innerHTML=COMP.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${['Đơn vị','Phân khúc','Giá tham khảo','Lưu ý'][i]}">${i===0?'<b>'+esc(c)+'</b>':esc(c)}</td>`).join('')}</tr>`).join('');
+
+const RECS=[
+ [0,'"Buổi đầu an tâm": đánh giá sức khỏe đầu buổi, giá bằng giá gói 10 buổi, trừ vào gói nếu mua trong 7 ngày',1,'Giá lẻ làm khách mới ngại; không đua giá 199.000đ như đối thủ'],
+ [0,'Chính sách bảo lưu, chuyển đổi, hủy gói. Buổi bầu chưa dùng chuyển sang sau sinh hoặc cho bé',1,'Gói trả trước 16–48 triệu; là bằng chứng cụ thể cho lời hứa "trọn hành trình"'],
+ [0,'Sửa bảo mẫu 24 giờ (2 người luân phiên hoặc ghi rõ giờ nghỉ, cân nhắc 2,9–3,2 triệu); tách gói "Đêm an giấc"; ghi phụ phí Tết bằng con số',1,'Đang rẻ hơn ca ngày + ca đêm; rủi ro an toàn'],
+ [0,'Thu hồi bảng bảo mẫu cũ; làm rõ ca 12 giờ',0,'Khách đang thấy hai giá khác nhau'],
+ [0,'Ghi cụ thể quyền lợi bác sĩ: 10–29 buổi = 1 lượt khám, từ 30 buổi = 2 lượt + 1 buổi tư vấn online, có tên bác sĩ',0,'"1–2 buổi" quá mơ hồ, trong khi đây là lý do chính để trả giá cao'],
+ [0,'Hạ giá lẻ của bé xuống 350.000 / 400.000 / 450.000đ, hoặc bỏ giá lẻ',1,'Giá lẻ cao hơn gói 10 buổi 50%'],
+ [0,'Trình bày lại bảng giá: trang đầu là hành trình mẹ–bé, ghi tổng tiền gói, neo gói đắt nhất lên trước, bỏ cột 60 buổi, có trang "Cam kết Nora"',0,'Khách cao cấp cần dễ chọn'],
+ [1,'"Tháng đầu về nhà": combo mẹ + bé theo tuần, một giá (minh họa 4 tuần 14,9 triệu, chưa tính biên lợi nhuận)',1,'Chưa đối thủ nào bán theo tuần tại nhà kèm bác sĩ'],
+ [1,'Thẻ quà Nora 5 / 10 / 20 triệu, có hộp quà, kịp Tết và 8/3',1,'Phục vụ người mua tặng: chồng, ông bà'],
+ [1,'"Đặt chỗ ở cữ" cho mẹ bầu tuần 28–32, đặt cọc giữ lịch',1,'Giữ khách trước khi bệnh viện bán gói ở cữ'],
+ [1,'Bảo mẫu theo tháng "Mẹ đi làm lại", cam kết giữ một người cố định',0,'Nỗi lo lớn nhất là đổi người liên tục'],
+ [1,'Gói chăm sóc mẹ sinh mổ (chỉ khi giấy phép cho phép)',1,'40–50% khách có thể sinh mổ; spa không làm được'],
+ [2,'Menu dịch vụ thêm (tư vấn sữa mẹ, hướng dẫn bố và bà tắm bé...). Thay gói 60 buổi của mẹ bằng thẻ thành viên 3 tháng. Rà soát cấp Cơ bản bằng dữ liệu',0,'Tăng giá trị đơn, gọn bảng giá']];
+const PT=['30 ngày','90 ngày','6 tháng'];
+document.getElementById('recs').innerHTML=RECS.map(([p,t,g,w])=>`<tr><td data-l="Ưu tiên"><span class="tag p${p}">${PT[p]}</span></td><td data-l="Đề xuất">${esc(t)}${g?' <span class="gd">GĐ quyết</span>':''}</td><td data-l="Vì sao">${esc(w)}</td></tr>`).join('');
+
+const COL={'Google':'#a8425f','Facebook':'#d9714f','Nội dung bằng chứng':'#8a6a74','TikTok/Instagram':'#c4577a','TikTok/Instagram/Threads':'#c4577a','Giới thiệu, đối tác':'#6f8a5a','CRM, đối tác, B2B':'#6f8a5a'};
+const PH=[
+ ['Sửa nền, bắt khách đang tìm','30 ngày, đến khoảng 07/01/2027',['Bảng giá mới, chính sách gói, quyền lợi bác sĩ','Công bố hồ sơ đội ngũ và giấy phép','Mở đặt trước bảo mẫu Tết; đẩy tắm bé ở Hà Nội mùa lạnh','Kênh: Google Search, Google Maps 2 cơ sở, Facebook'],[['Google',45],['Facebook',40],['Nội dung bằng chứng',15]]],
+ ['Ra sản phẩm hành trình','90 ngày, đến khoảng 07/03/2027',['"Tháng đầu về nhà", Thẻ quà, Đặt chỗ ở cữ, Bảo mẫu tháng','Thêm TikTok, Instagram; chương trình giới thiệu','Thử hợp tác 1–2 phòng khám sản mỗi thành phố'],[['Google',35],['Facebook',30],['TikTok/Instagram',20],['Giới thiệu, đối tác',15]]],
+ ['Giữ khách trọn hành trình','6 tháng, đến khoảng 06/2027',['CRM nhắc khách chuyển gói theo hành trình','Threads, KOL mẹ bỉm nhỏ, phúc lợi thai sản cho doanh nghiệp','Có thể mở lớp tiền sản, lớp chăm bé tại cơ sở'],[['Google',30],['Facebook',25],['TikTok/Instagram/Threads',25],['CRM, đối tác, B2B',20]]]];
+document.getElementById('phases').innerHTML=PH.map(([t,w,li,mix])=>`<div class="phase"><h3>${esc(t)}</h3><div class="when">${esc(w)}</div><ul>${li.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="mix" role="img" aria-label="Phân bổ ngân sách">${mix.map(([k,v])=>`<span style="width:${v}%;background:${COL[k]}" title="${esc(k)} ${v}%">${v}%</span>`).join('')}</div><div class="legend">${mix.map(([k,v])=>`${esc(k)} ${v}%`).join(' · ')}</div></div>`).join('');
+
+const QS=[
+ ['Q1','Cung cấp và cho phép công bố giấy phép, hồ sơ bác sĩ, điều dưỡng','Rất gấp'],
+ ['Q2','Chính sách bảo lưu, chuyển đổi (bầu → sau sinh → bé), chuyển nhượng, hủy, hoàn tiền','Rất gấp'],
+ ['Q3','Bảo mẫu 24 giờ: 1 hay 2 người, giữ 2,5 triệu hay nâng giá; giá "Đêm an giấc"; phụ phí Tết','Rất gấp'],
+ ['Q4','Áp dụng "Buổi đầu an tâm" không, giá và điều kiện trừ vào gói','Gấp'],
+ ['Q5','Giá lẻ của bé: hạ hay bỏ','Gấp'],
+ ['Q10','Giấy phép có cho chăm sóc vết mổ tại nhà không (gói mẹ sinh mổ)','Gấp'],
+ ['Q11','Duyệt bảo mẫu là dòng doanh thu thứ 2 và quy tắc "ngân sách theo nguồn người"; hiện có bao nhiêu bảo mẫu mỗi thành phố','Gấp'],
+ ['Q6','Đổi tên cấp gói Cơ bản / Nâng cao / Cao cấp thành tên theo lợi ích','Trung bình'],
+ ['Q7','Giá và cấu hình "Tháng đầu về nhà", Thẻ quà, cọc "Đặt chỗ ở cữ", bảo mẫu tháng','Trung bình, trước Tết'],
+ ['Q8','Phạm vi phục vụ (danh sách quận), phí ngoài phạm vi; giá tại cơ sở có khác tại nhà không','Trung bình'],
+ ['Q9','Có dùng Zalo để bán thẻ quà và chăm sóc khách không','Trung bình']];
+document.getElementById('qs').innerHTML=QS.map(([a,b,c])=>`<tr><td data-l="Mã"><b>${a}</b></td><td data-l="Quyết định">${esc(b)}</td><td data-l="Mức gấp" class="${c==='Rất gấp'?'gd':''}">${esc(c)}</td></tr>`).join('');
+
+// positioning map
+const PTS=[['Mama Maia',200,1,0],['Bảo Hà Spa',850,1.8,0],['Hà Nội Care',492,2.5,0],['Care With Love',540,2.9,0],['Momby',400,3.3,0],['FV trung tâm',540,4.4,0],['FV quận xa',1050,4.5,0],['Nora hiện tại',775,2.2,1],['Nora mục tiêu',775,4.2,2]];
+const s=document.getElementById('map');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,ml=W<520?30:44,mr=16,mt=14,mb=40;
+ const x=v=>ml+(v-100)/(1200-100)*(W-ml-mr),y=v=>mt+(5-v)/4.4*(H-mt-mb);
+ const cs=getComputedStyle(document.documentElement),pl=cs.getPropertyValue('--plum'),pe=cs.getPropertyValue('--peach'),ru=cs.getPropertyValue('--rule'),mu=cs.getPropertyValue('--mute');
+ const ticks=(W<520?[200,600,1000]:[200,400,600,800,1000,1200]);
+ let h=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${pe}"/></marker></defs>`;
+ h+=`<rect x="${x(650)}" y="${y(5)}" width="${x(1200)-x(650)}" height="${y(3.6)-y(5)}" fill="${pe}" opacity=".12" rx="8"/>`;
+ h+=ticks.map(t=>`<line x1="${x(t)}" x2="${x(t)}" y1="${mt}" y2="${H-mb}" stroke="${ru}"/><text x="${x(t)}" y="${H-mb+18}" text-anchor="middle" style="fill:${mu}">${t>=1000?(t/1000).toString().replace('.',',')+' tr':t+'k'}</text>`).join('');
+ h+=`<line x1="${ml}" x2="${W-mr}" y1="${H-mb}" y2="${H-mb}" stroke="${mu}"/><line x1="${ml}" x2="${ml}" y1="${mt}" y2="${H-mb}" stroke="${mu}"/>`;
+ h+=`<text x="${W-mr}" y="${H-6}" text-anchor="end" style="fill:${mu}">Giá mỗi buổi →</text>`;
+ h+=`<text transform="translate(${ml-14},${mt+4}) rotate(-90)" text-anchor="end" style="fill:${mu}">Chuyên môn y tế cảm nhận →</text>`;
+ h+=`<line x1="${x(775)}" y1="${y(2.2)-12}" x2="${x(775)}" y2="${y(4.2)+14}" stroke="${pe}" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ah)"/>`;
+ h+=PTS.map(([n,p,e,k])=>{const cx=x(p),cy=y(e),r=k?9:6,right=cx<W*.62;
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${k===2?pe:k?pl:'none'}" stroke="${k?'none':mu}" stroke-width="2"/><text x="${cx+(right?12:-12)}" y="${cy+4}" text-anchor="${right?'start':'end'}" style="font-weight:${k?600:400}">${n}</text>`}).join('');
+ h+=`<text x="${x(1190)}" y="${y(4.95)+14}" text-anchor="end" style="fill:${mu}">Vùng Nora nên chiếm</text>`;
+ s.innerHTML=h};
+const ro=new ResizeObserver(draw);ro.observe(s);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+}
+</script>
+</body>
+</html>
