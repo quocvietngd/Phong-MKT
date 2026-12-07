@@ -18,7 +18,14 @@
 | **Nâng cao** | 90 phút | Massage body **+ chăm sóc vóc dáng và da** |
 | **Cao cấp** | 120 phút | Toàn bộ Nâng cao **+ chăm sóc kiến thức và tâm lý** (tư vấn, đồng hành tinh thần) |
 
-Số bước trong quy trình tăng dần theo cấp. Gói Ngọc Nhi An Lành (trẻ sơ sinh) có thời lượng 30/45/60 phút; nội dung từng cấp của gói bé (chưa có, cần Giám đốc bổ sung).
+Số bước trong quy trình tăng dần theo cấp.
+
+**Gói bé — Ngọc Nhi An Lành** (Giám đốc xác nhận 2026-12-07)
+| Cấp | Thời gian | Nội dung |
+|---|---|---|
+| **Cơ bản** | 30 phút | **Tắm + massage cơ bản** |
+| **Nâng cao** | 45 phút | Tắm + **massage vận động nâng cao** |
+| **Cao cấp ★** | 60 phút | Nâng cao **+ kỹ năng phát triển thể chất và trí tuệ sớm** cho bé |
 
 ## 1. AN THAI DƯỠNG SẮC — chăm sóc mẹ bầu
 | Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
@@ -64,6 +71,6 @@ Thông điệp bảng giá: *"Thuê càng nhiều tiếng — giá mỗi tiếng
 - Ăn ở cho bảo mẫu ở lại qua đêm: tính riêng theo thỏa thuận.
 
 ## Chưa có (cần Giám đốc bổ sung)
-- Chi tiết từng bước quy trình trong mỗi gói; nội dung 3 cấp của gói Ngọc Nhi An Lành
+- Chi tiết từng bước quy trình trong mỗi gói
 - Điểm khác biệt (USP) so với đối thủ
 - Khuyến mãi đang chạy

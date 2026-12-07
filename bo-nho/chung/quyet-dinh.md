@@ -12,3 +12,4 @@
 | 2026-12-07 | Bảng giá bảo mẫu áp dụng: file "Bảng Giá Bảo Mẫu Nora" (thay bảng bảo mẫu trong bảng giá chung) | Lan, Dũng, Hà |
 | 2026-12-07 | Xác nhận: An Thai Dưỡng Sắc = mẹ bầu; Hương Sắc Tái Sinh = mẹ sau sinh; Ngọc Nhi An Lành = trẻ sơ sinh | Tất cả |
 | 2026-12-07 | Cấp gói: Cơ bản = massage body; Nâng cao = + vóc dáng & da; Cao cấp = + kiến thức & tâm lý | Lan, Hà, Dũng |
+| 2026-12-07 | Gói bé: Cơ bản = tắm + massage cơ bản; Nâng cao = massage vận động nâng cao; Cao cấp = + phát triển thể chất & trí tuệ sớm | Lan, Hà, Dũng |
