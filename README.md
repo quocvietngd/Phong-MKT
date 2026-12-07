@@ -1,4 +1,4 @@
-# Phòng Marketing ảo
+# Phòng Marketing ảo — ONHUB
 
 Mỗi vị trí trong phòng là một agent (nhân viên) có vai trò, tính cách và phạm vi công việc riêng, không chồng chéo. Mọi thông tin được ghi vào bộ nhớ dùng chung trong repo, nên khi giao việc mới không phải nhắc lại.
 

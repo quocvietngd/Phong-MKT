@@ -3,3 +3,6 @@
 
 | Ngày | Quyết định | Áp dụng cho |
 |---|---|---|
+| 2026-12-07 | Xưng hô với khách hàng là "anh/chị" | Mọi nội dung |
+| 2026-12-07 | Ngân sách marketing linh hoạt, thường ~25% (theo doanh thu) | Khôi, Dũng |
+| 2026-12-07 | Kênh hoạt động: Facebook, TikTok, Threads, Instagram, Google | Hà, Dũng, Phong |
