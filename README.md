@@ -17,6 +17,7 @@ Mỗi vị trí trong phòng là một agent (nhân viên) có vai trò, tính c
 - Hồ sơ nhân viên: [.claude/agents/](.claude/agents/)
 - Bộ nhớ: [bo-nho/](bo-nho/)
 - Sản phẩm công việc: [cong-viec/](cong-viec/)
+- Mô hình 3D phòng làm việc: [tai-lieu/mo-hinh-3d/](tai-lieu/mo-hinh-3d/) (bản xem trực tuyến: https://claude.ai/artifact/9qabLuUZoV9y89hmNhbwmv)
 
 ## Cách giao việc
 Chỉ cần nói với Trưởng phòng, ví dụ: *"Lên kế hoạch ra mắt sản phẩm X tháng 1"* hoặc *"Nhờ Sơn Ca Mơ Mộng viết 3 caption Facebook cho chương trình Tết"*. Trưởng phòng sẽ tự chia việc cho đúng người.

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phòng MKT 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and playful but tidy: a working studio seen through glass
+   IDEA a dollhouse cut-away of the Nora marketing room, with work packets flying between desks
+   PICTURE the live 3D room: 8 animal staff at desks around a glowing shared-memory crystal
+   COLOUR Nora blush ground, plum ink and accent, peach for memory, deep plum at night
+   TYPE Cormorant Garamond (Nora's thin serif) + Be Vietnam Pro
+   LAYOUT laptop: scene 2/3 left, process panel right; phone: title, scene, panel stacked */
+:root{color-scheme:light;--bg:#fdeeec;--ink:#3a1d28;--plum:#b24e6b;--peach:#e58a74;--soft:#f6d9d3;--card:#fff8f6;--mute:#7a5a64}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding:18px max(3vw,16px) 12px}
+h1{font:600 clamp(30px,4vw,44px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1 small{display:block;font:400 15px/1.4 "Be Vietnam Pro",sans-serif;color:var(--mute);margin-top:6px;letter-spacing:0}
+.flows{display:flex;flex-wrap:wrap;gap:8px}
+button{font:500 15px "Be Vietnam Pro",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--plum);background:transparent;color:var(--plum);cursor:pointer}
+button:hover{background:#f3d3d6}
+button[aria-pressed=true]{background:var(--plum);color:#fff}
+button:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);gap:16px;padding:0 max(3vw,16px) 20px;height:calc(100% - 120px);min-height:560px}
+.stage{position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(#f9e3df,#f1cfc9)}
+.view{position:absolute;inset:0;overflow:hidden}
+.view canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
+.lbl{position:absolute;left:0;top:0;transform:translate(-50%,-100%);font:600 13px "Be Vietnam Pro",sans-serif;white-space:nowrap;padding:3px 9px;border-radius:12px;background:rgba(255,248,246,.92);color:var(--ink);pointer-events:none;box-shadow:0 1px 0 rgba(58,29,40,.15)}
+.lbl.on{background:var(--plum);color:#fff}
+.lbl.hub{background:var(--peach);color:#fff}
+.status{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:10px;align-items:center;background:rgba(255,248,246,.95);border-radius:14px;padding:10px 12px}
+.status p{margin:0;flex:1;font-size:15px}
+.status button{flex:none;padding:0 14px}
+aside{display:flex;flex-direction:column;gap:14px;overflow:auto}
+.card{background:var(--card);border-radius:16px;padding:16px 18px}
+.card h2{font:600 26px/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 4px}
+.card h3{font:600 13px "Be Vietnam Pro",sans-serif;color:var(--mute);margin:12px 0 4px}
+.card ul{margin:0;padding-left:18px}
+.role{color:var(--plum);font-weight:600;margin:0}
+.trait{margin:6px 0 0;color:var(--mute)}
+ol.steps{list-style:none;margin:8px 0 0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start;padding:6px 0;border-top:1px solid var(--soft);color:var(--mute)}
+ol.steps li::before{content:counter(s);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:600;background:var(--soft);color:var(--plum)}
+ol.steps li.on{color:var(--ink);font-weight:600}
+ol.steps li.on::before{background:var(--plum);color:#fff}
+ol.steps li.done::before{background:var(--peach);color:#fff}
+.roster{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.roster button{min-height:36px;font-size:14px;padding:0 12px;border-width:1px}
+.note{font-size:13px;color:var(--mute);margin:0}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);height:auto}.stage{height:62vh;min-height:380px}aside{overflow:visible}}
+@media(max-width:600px){header{padding-top:14px}.stage{height:auto;min-height:0}.view{position:relative;height:58vh;min-height:360px}.status{position:static;flex-wrap:wrap;border-radius:0;background:var(--card)}.status p{flex-basis:100%}.status button{flex:1}.flows button{font-size:14px;padding:0 12px}.status p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.lbl{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Phòng Marketing Nora đang làm việc<small>Xoay, phóng to bằng chuột hoặc ngón tay. Bấm vào một nhân viên để xem việc của họ.</small></h1>
+  <div class="flows" role="group" aria-label="Chọn quy trình">
+    <button id="f-camp" data-f="camp" aria-pressed="true">Chiến dịch mới</button>
+    <button id="f-social" data-f="social" aria-pressed="false">Bài mạng xã hội</button>
+    <button id="f-blog" data-f="blog" aria-pressed="false">Bài blog</button>
+    <button id="f-report" data-f="report" aria-pressed="false">Báo cáo tháng</button>
+  </div>
+</header>
+<main>
+  <section class="stage" aria-label="Mô hình 3D phòng marketing">
+    <div class="view" id="stage"></div>
+    <div class="status"><p id="status">Đang tải mô hình…</p><button id="play" aria-label="Tạm dừng">Tạm dừng</button><button id="next">Bước tiếp</button></div>
+  </section>
+  <aside>
+    <div class="card"><h3 style="margin-top:0">Quy trình đang chạy</h3><ol class="steps" id="steps"></ol></div>
+    <div class="card" id="info"></div>
+    <div class="card"><h3 style="margin-top:0">Cả bầy</h3><div class="roster" id="roster"></div>
+      <p class="note" style="margin-top:10px">Mũi tên sáng là việc được giao hoặc kết quả nộp lại. Viên pha lê ở giữa là bộ nhớ chung: ai cũng đọc trước khi làm và ghi lại sau khi xong.</p></div>
+  </aside>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const AG=[
+ {id:'soi',name:'Sói Đầu Đàn',role:'Trưởng phòng · điều phối',type:'wolf',col:0x8f8b98,trait:'Dẫn dắt cả bầy: chững chạc, ngắn gọn, có trách nhiệm.',does:['Nhận việc từ Giám đốc, chia cho đúng người','Kiểm tra chất lượng, đúng phạm vi','Ghi quyết định và phản hồi vào bộ nhớ','Báo cáo Giám đốc'],not:['Không tự làm chuyên môn'],mem:'thuong-hieu.md, san-pham.md, quyet-dinh.md, nhat-ky-giao-viec.md'},
+ {id:'cu',name:'Cú Thông Thái',role:'Chiến lược & Insight',type:'owl',col:0x8a5a3c,trait:'Nhìn xa, quan sát kỹ, nói ít nhưng câu nào cũng có căn cứ.',does:['Nghiên cứu thị trường, đối thủ','Chân dung khách hàng, insight','Định vị, thông điệp, trụ cột nội dung','Khung chiến dịch, ngân sách tổng theo kênh'],not:['Viết bài','Thiết kế','Lịch đăng','Chạy quảng cáo'],mem:'khach-hang.md, doi-thu.md'},
+ {id:'sonca',name:'Sơn Ca Mơ Mộng',role:'Content Writer',type:'bird',col:0xf0b93f,trait:'Câu chữ có nhạc điệu, chạm vào cảm xúc người đọc.',does:['Viết mọi văn bản: bài đăng, caption, blog','Kịch bản video, email, landing page','Ad copy, slogan, tên chiến dịch'],not:['Chọn chủ đề và lịch đăng','Nghiên cứu từ khóa','Thiết kế hình'],mem:'Sổ tay riêng: phản hồi của Giám đốc về câu chữ'},
+ {id:'cong',name:'Công Điệu Đà',role:'Creative / Thiết kế',type:'peacock',col:0x1f7f8c,trait:'Mê cái đẹp, từng chi tiết màu sắc đều có chủ ý.',does:['Nhận diện hình ảnh: màu, font, phong cách','Brief thiết kế, moodboard, prompt ảnh AI','Storyboard video, mockup banner'],not:['Viết headline, caption chính','Chiến lược','Cấu hình quảng cáo'],mem:'Sổ tay riêng: nhận diện đã chốt'},
+ {id:'tho',name:'Thỏ Tinh Nghịch',role:'Social Media',type:'rabbit',col:0xf4efec,trait:'Nhanh, lanh lợi, luôn đánh hơi thấy trend mới đầu tiên.',does:['Chiến lược từng kênh: Facebook, TikTok, Threads, Instagram','Lịch nội dung, định dạng, giờ đăng, hashtag','Quản lý cộng đồng, trả lời bình luận'],not:['Viết bài hoàn chỉnh','Thiết kế','Quảng cáo trả phí'],mem:'Sổ tay riêng: kênh và lịch đang chạy'},
+ {id:'cao',name:'Cáo Tinh Ranh',role:'Performance Ads',type:'fox',col:0xe0733a,trait:'Tinh với con số, tìm đường ngắn nhất tới chuyển đổi.',does:['Cấu trúc chiến dịch Meta, TikTok, Google Ads','Đối tượng, ngân sách chi tiết, giá thầu','A/B test, tối ưu CPA và ROAS'],not:['Viết ad copy','Làm hình quảng cáo','Báo cáo tổng'],mem:'Sổ tay riêng: chiến dịch và bài học test'},
+ {id:'rua',name:'Rùa Kiên Nhẫn',role:'SEO',type:'turtle',col:0x7da35a,trait:'Chậm mà chắc, leo từng bậc thứ hạng, về đích bền vững.',does:['Nghiên cứu từ khóa','SEO brief cho bài viết','Tối ưu website noracare.vn','Chấm điểm SEO bài đã viết'],not:['Viết bài','Chạy Google Ads'],mem:'Sổ tay riêng: bản đồ từ khóa'},
+ {id:'soc',name:'Sóc Tỉ Mỉ',role:'Data & Báo cáo',type:'squirrel',col:0xb5703f,trait:'Gom từng hạt dữ liệu, sắp xếp ngăn nắp, không sót con số nào.',does:['Bộ KPI và cách đo lường','Đọc số liệu, báo cáo tuần và tháng','Đánh giá hiệu quả từng kênh'],not:['Đổi chiến lược','Tối ưu quảng cáo cụ thể','Viết nội dung'],mem:'kpi-va-so-lieu.md'}
+];
+const BY=Object.fromEntries(AG.map(a=>[a.id,a]));
+const FLOWS={
+ camp:{title:'lên chiến dịch mới',seq:[['cu','chiến lược, khách hàng, thông điệp'],['soc','biến mục tiêu thành KPI'],['rua','bộ từ khóa cho website'],['tho','kế hoạch kênh và lịch đăng'],['sonca','viết bài, caption, kịch bản'],['cong','hình ảnh và video'],['cao','dựng chiến dịch quảng cáo']]},
+ social:{title:'làm một bài mạng xã hội',seq:[['tho','chọn góc nội dung, định dạng, giờ đăng'],['sonca','viết caption theo giọng Nora'],['cong','thiết kế hình cho bài']]},
+ blog:{title:'viết một bài blog',seq:[['rua','lập SEO brief và từ khóa'],['sonca','viết bài theo brief'],['rua','chấm điểm SEO, đề xuất sửa']]},
+ report:{title:'báo cáo tháng',seq:[['soc','tổng hợp số liệu, đánh giá KPI'],['cao','đề xuất tối ưu quảng cáo']]}
+};
+const $=id=>document.getElementById(id);
+const stage=$('stage'),statusEl=$('status'),stepsEl=$('steps'),infoEl=$('info');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function showInfo(id){const a=BY[id];
+ infoEl.innerHTML=`<h2>${a.name}</h2><p class="role">${a.role}</p><p class="trait">${a.trait}</p><h3>Làm</h3><ul>${a.does.map(x=>`<li>${x}</li>`).join('')}</ul><h3>Không làm</h3><ul>${a.not.map(x=>`<li>${x}</li>`).join('')}</ul><h3>Bộ nhớ phụ trách</h3><p style="margin:0">${a.mem}</p>`;}
+$('roster').innerHTML=AG.map(a=>`<button id="r-${a.id}" data-id="${a.id}">${a.name}</button>`).join('');
+$('roster').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showInfo(b.dataset.id)});
+showInfo('soi');
+
+if(!window.THREE){statusEl.textContent='Không tải được thư viện 3D. Hãy tải lại trang.';}else{
+const T=THREE;
+const renderer=new T.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
+stage.prepend(renderer.domElement);
+const scene=new T.Scene();
+const cam=new T.PerspectiveCamera(42,1,.1,200);cam.position.set(13,14,17);
+const ctl=new T.OrbitControls(cam,renderer.domElement);
+ctl.target.set(0,1.2,0);ctl.enableDamping=true;ctl.minDistance=10;ctl.maxDistance=46;ctl.maxPolarAngle=Math.PI*.46;ctl.enablePan=false;
+scene.add(new T.HemisphereLight(0xfff4f0,0xc98f8f,.75));
+const sun=new T.DirectionalLight(0xffffff,.75);sun.position.set(8,16,10);sun.castShadow=true;
+sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-14,right:14,top:14,bottom:-14});scene.add(sun);
+
+const M=(c,o={})=>new T.MeshStandardMaterial(Object.assign({color:c,roughness:.75},o));
+function mesh(g,m,x=0,y=0,z=0,par){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;(par||scene).add(o);return o}
+const S=(r,w=20,h=14)=>new T.SphereGeometry(r,w,h);
+
+// room
+mesh(new T.BoxGeometry(24,.4,24),M(0xf3d6cf),0,-.2,0).castShadow=false;
+mesh(new T.CylinderGeometry(5,5,.05,48),M(0xe9b9b7),0,.03,0);
+mesh(new T.BoxGeometry(24,7,.4),M(0xfbe9e5),0,3.5,-12);
+mesh(new T.BoxGeometry(.4,7,24),M(0xf8e1dc),-12,3.5,0);
+for(const x of[-6,0,6])mesh(new T.BoxGeometry(4,3,.1),M(0xffffff,{emissive:0xfff1e6,emissiveIntensity:.5}),x,4,-11.75);
+mesh(new T.BoxGeometry(.1,2.6,6),M(0xffffff),-11.75,3.6,-2);
+function plant(x,z){mesh(new T.CylinderGeometry(.45,.35,.9,16),M(0xb24e6b),x,.45,z);for(let i=0;i<5;i++)mesh(S(.5+i%2*.15,12,10),M(0x6f9a5a),x+Math.sin(i*1.3)*.4,1.3+i*.22,z+Math.cos(i*1.3)*.4)}
+plant(-10.5,-10.5);plant(10.5,-10.5);plant(-10.5,9.5);
+
+// memory hub
+const hub=new T.Group();scene.add(hub);
+mesh(new T.CylinderGeometry(1.3,1.6,.9,32),M(0xb24e6b),0,.45,0,hub);
+mesh(new T.CylinderGeometry(1.4,1.4,.12,32),M(0xfff8f6),0,.95,0,hub);
+const crystal=mesh(new T.OctahedronGeometry(.85),M(0xe58a74,{emissive:0xe58a74,emissiveIntensity:.45,roughness:.2,metalness:.1}),0,2.4,0,hub);
+const books=[0xb24e6b,0xf0b93f,0x7da35a,0x1f7f8c,0xe58a74];
+books.forEach((c,i)=>{const b=mesh(new T.BoxGeometry(.5,.12,.38),M(c),Math.cos(i*1.26)*.85,1.1,Math.sin(i*1.26)*.85,hub);b.rotation.y=-i*1.26});
+
+// characters
+const ear=(par,c,x,y,z,s=[.14,.34])=>{const e=mesh(new T.ConeGeometry(s[0],s[1],12),M(c),x,y,z,par);return e};
+const eye=(par,x,y,z,r=.06)=>mesh(S(r,10,8),M(0x1b1214),x,y,z,par);
+function animal(a){
+ const g=new T.Group(),c=a.col,dark=new T.Color(c).multiplyScalar(.7).getHex();
+ const body=mesh(S(.55),M(c),0,1.05,0,g);body.scale.set(1,1.2,.9);
+ const head=new T.Group();head.position.y=1.95;g.add(head);
+ mesh(S(.42),M(c),0,0,0,head);
+ const t=a.type;
+ if(t==='wolf'||t==='fox'){ear(head,c,-.22,.42,0);ear(head,c,.22,.42,0);const sn=mesh(new T.ConeGeometry(.16,.4,12),M(t==='fox'?0xfff3e8:0xd8d4dc),0,-.08,.45,head);sn.rotation.x=Math.PI/2;mesh(S(.05,8,6),M(0x1b1214),0,-.08,.66,head);eye(head,-.15,.08,.36);eye(head,.15,.08,.36);
+  const tail=mesh(new T.ConeGeometry(.16,.9,12),M(c),0,.7,-.6,g);tail.rotation.x=-2.2;if(t==='fox')mesh(S(.12,10,8),M(0xfff3e8),0,.42,-.95,g);}
+ if(t==='owl'){for(const s of[-1,1]){mesh(S(.15,12,10),M(0xfff8f6),s*.16,.05,.34,head);eye(head,s*.16,.05,.47,.075);ear(head,dark,s*.25,.4,0,[.08,.25])}const bk=mesh(new T.ConeGeometry(.07,.18,8),M(0xf0a03c),0,-.12,.42,head);bk.rotation.x=Math.PI/2;
+  for(const s of[-1,1]){const w=mesh(S(.32,12,10),M(dark),s*.5,1.05,0,g);w.scale.set(.4,1,.8)}}
+ if(t==='bird'||t==='peacock'){const bk=mesh(new T.ConeGeometry(.08,.28,8),M(0xe58a3c),0,-.02,.46,head);bk.rotation.x=Math.PI/2;eye(head,-.17,.08,.33);eye(head,.17,.08,.33);
+  for(let i=-1;i<=1;i++){const cr=mesh(S(.06,8,6),M(t==='bird'?0xe58a3c:0x2fae9a),i*.09,.48+(i?0:.08),0,head)}
+  if(t==='peacock'){for(let i=0;i<9;i++){const an=(i-4)*.32;const f=new T.Group();f.position.set(0,1.1,-.45);f.rotation.z=an;g.add(f);const fe=mesh(S(.32,12,10),M(i%2?0x2fae9a:0x1f6fb2),0,.9,0,f);fe.scale.set(.35,1.4,.12);mesh(S(.09,8,6),M(0xf0b93f),0,1.25,.05,f)}}
+  else{for(const s of[-1,1]){const w=mesh(S(.3,12,10),M(0xd9a02f),s*.5,1.1,0,g);w.scale.set(.35,.9,.8)}}}
+ if(t==='rabbit'){for(const s of[-1,1]){const e=mesh(S(.13,12,10),M(c),s*.15,.62,0,head);e.scale.set(1,3.4,.6);mesh(S(.07,8,6),M(0xf4b6c2),s*.15,.62,.07,head).scale.set(1,3,.3)}eye(head,-.15,.08,.36);eye(head,.15,.08,.36);mesh(S(.06,8,6),M(0xf4a0b5),0,-.06,.41,head);mesh(S(.18,10,8),M(0xffffff),0,.75,-.55,g)}
+ if(t==='turtle'){const sh=mesh(new T.SphereGeometry(.75,20,12,0,Math.PI*2,0,Math.PI/2),M(0x3f6b34),0,.95,-.15,g);sh.scale.set(1,1.1,1);eye(head,-.15,.06,.36);eye(head,.15,.06,.36);for(let i=0;i<6;i++)mesh(S(.16,8,6),M(0x5c8a46),Math.cos(i)*.45,1.55,-.15+Math.sin(i)*.45,g).scale.y=.4}
+ if(t==='squirrel'){ear(head,c,-.2,.4,0,[.1,.25]);ear(head,c,.2,.4,0,[.1,.25]);eye(head,-.15,.08,.36);eye(head,.15,.08,.36);mesh(S(.06,8,6),M(0x3a1d28),0,-.04,.42,head);
+  for(let i=0;i<6;i++)mesh(S(.32-i*.02,12,10),M(i%2?c:dark),0,.6+i*.32,-.6-Math.sin(i*.6)*.35,g)}
+ g.userData={id:a.id,head};
+ return g;
+}
+const R=7.2,pos={},figs={},screens={};
+function desk(a,x,z,face){
+ const g=new T.Group();g.position.set(x,0,z);scene.add(g);g.lookAt(face.x,0,face.z);
+ mesh(new T.CylinderGeometry(.45,.35,.6,16),M(0xfff8f6),0,.3,0,g);
+ const f=animal(a);f.position.y=-.1;g.add(f);figs[a.id]=f;
+ mesh(new T.BoxGeometry(2.2,.12,1.1),M(0xffffff),0,1.25,1.15,g);
+ for(const s of[-1,1])mesh(new T.BoxGeometry(.1,1.2,1),M(0xe9cfc9),s*1,.62,1.15,g);
+ const sc=mesh(new T.BoxGeometry(1.1,.7,.06),M(0x3a1d28,{emissive:0xb24e6b,emissiveIntensity:.1}),0,1.75,1.5,g);sc.rotation.x=-.12;screens[a.id]=sc;
+ pos[a.id]=new T.Vector3(x,2.6,z);
+}
+AG.slice(1).forEach((a,i)=>{const th=(55+i*(250/6))*Math.PI/180;desk(a,Math.sin(th)*R,Math.cos(th)*R,new T.Vector3(0,0,0))});
+desk(AG[0],0,4.4,new T.Vector3(0,0,14));
+pos.hub=new T.Vector3(0,2.6,0);
+// Giám đốc door
+const door=new T.Group();door.position.set(9.5,0,3);door.rotation.y=-Math.PI/2;scene.add(door);
+mesh(new T.BoxGeometry(2.4,3.6,.25),M(0xb24e6b),0,1.8,0,door);
+mesh(new T.BoxGeometry(1.8,3.1,.3),M(0xfff1e6,{emissive:0xffe2d4,emissiveIntensity:.6}),0,1.55,0,door);
+pos.gd=new T.Vector3(9.5,2.4,3);
+
+// labels
+const labels={};
+function addLabel(id,text,cls){const d=document.createElement('div');d.className='lbl '+(cls||'');d.textContent=text;stage.appendChild(d);labels[id]=d}
+AG.forEach(a=>addLabel(a.id,a.name));addLabel('hub','Bộ nhớ chung','hub');addLabel('gd','Giám đốc','hub');
+const lblY={hub:3.7,gd:4.1};
+
+// packets
+const pk=[];for(let i=0;i<3;i++){const m=mesh(S(.22,14,10),M(0xb24e6b,{emissive:0xb24e6b,emissiveIntensity:.8}));m.visible=false;
+ const tr=[];for(let j=0;j<8;j++){const t2=mesh(S(.13-j*.012,8,6),M(0xe58a74,{emissive:0xe58a74,emissiveIntensity:.6,transparent:true,opacity:.75-j*.08}));t2.visible=false;t2.castShadow=false;tr.push(t2)}pk.push({m,tr})}
+function arc(a,b,t){const mid=a.clone().add(b).multiplyScalar(.5);mid.y+=2.2+a.distanceTo(b)*.12;const u=1-t;return a.clone().multiplyScalar(u*u).add(mid.multiplyScalar(2*u*t)).add(b.clone().multiplyScalar(t*t))}
+
+// steps
+let flow='camp',steps=[],stages=[],si=0,st=0,playing=!reduce;const DUR=2.6;
+function build(){const F=FLOWS[flow];steps=[{who:'soi',stage:0,t:`Giám đốc giao việc: ${F.title}.`,p:[['gd','soi']]}];stages=['Giám đốc giao việc cho Sói Đầu Đàn'];
+ F.seq.forEach(([id,txt],k)=>{const n=BY[id].name;stages.push(`${n}: ${txt}`);
+  steps.push({who:'soi',stage:k+1,t:`Sói Đầu Đàn giao cho ${n}: ${txt}.`,p:[['soi',id]]});
+  steps.push({who:id,stage:k+1,t:`${n} đọc bộ nhớ chung, rồi bắt tay làm: ${txt}.`,p:[['hub',id]]});
+  steps.push({who:id,stage:k+1,t:`${n} nộp kết quả cho Sói Đầu Đàn và ghi điều học được vào bộ nhớ.`,p:[[id,'soi'],[id,'hub']]});});
+ stages.push('Sói Đầu Đàn kiểm tra, ghi nhật ký, báo cáo Giám đốc');
+ steps.push({who:'soi',stage:stages.length-1,t:'Sói Đầu Đàn kiểm tra, ghi nhật ký giao việc và báo cáo Giám đốc.',p:[['soi','hub'],['soi','gd']]});
+ si=0;st=0;renderSteps();}
+function renderSteps(){const s=steps[si];stepsEl.innerHTML=stages.map((x,i)=>`<li class="${i===s.stage?'on':i<s.stage?'done':''}">${x}</li>`).join('');statusEl.textContent=s.t;
+ for(const id in labels)labels[id].classList.toggle('on',id===s.who)}
+document.querySelector('.flows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;flow=b.dataset.f;document.querySelectorAll('.flows button').forEach(x=>x.setAttribute('aria-pressed',x===b));build()});
+$('play').addEventListener('click',()=>{playing=!playing;$('play').textContent=playing?'Tạm dừng':'Chạy tiếp'});
+$('play').textContent=playing?'Tạm dừng':'Chạy tiếp';
+$('next').addEventListener('click',()=>{si=(si+1)%steps.length;st=0;renderSteps()});
+build();
+
+// picking
+const ray=new T.Raycaster(),mv=new T.Vector2();let down=null;
+renderer.domElement.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY]});
+renderer.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const r=renderer.domElement.getBoundingClientRect();
+ mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,cam);
+ const hit=ray.intersectObjects(Object.values(figs),true)[0];if(!hit)return;let o=hit.object;while(o&&!o.userData.id)o=o.parent;if(o)showInfo(o.userData.id)});
+
+function size(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.position.setLength(w/h<1?Math.min(46,30/(w/h)):26);cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(size);ro.observe(stage);size();
+
+const clock=new T.Clock(),v=new T.Vector3();
+function frame(){const dt=Math.min(clock.getDelta(),.05),time=clock.elapsedTime;
+ if(playing){st+=dt;if(st>DUR){si=(si+1)%steps.length;st=0;renderSteps()}}
+ const s=steps[si],e=Math.min(1,st/1.4),ease=e<.5?2*e*e:1-(-2*e+2)**2/2;
+ pk.forEach((p,i)=>{const pr=s.p[i];p.m.visible=!!pr&&e<1;p.tr.forEach((t,j)=>{t.visible=p.m.visible&&ease>j*.03});if(!pr)return;
+  const a=pos[pr[0]],b=pos[pr[1]];p.m.position.copy(arc(a,b,ease));p.tr.forEach((t,j)=>t.position.copy(arc(a,b,Math.max(0,ease-(j+1)*.03))))});
+ const hubHit=s.p.some(x=>x[1]==='hub')&&e>.9;
+ crystal.rotation.y=time*.6;crystal.position.y=2.4+Math.sin(time*1.6)*.12;crystal.scale.setScalar(hubHit?1.25:1);crystal.material.emissiveIntensity=hubHit?1:.45;
+ AG.forEach(a=>{const on=a.id===s.who,f=figs[a.id];f.position.y=-.1+(on?Math.abs(Math.sin(time*6))*.12:Math.sin(time*1.5+a.col)*.02);
+  f.userData.head.rotation.y=on?Math.sin(time*3)*.25:0;screens[a.id].material.emissiveIntensity=on?.9:.1});
+ ctl.update();renderer.render(scene,cam);
+ const W=stage.clientWidth,H=stage.clientHeight;
+ for(const id in labels){v.copy(pos[id]);v.y=lblY[id]||(id==='soi'?3.2:3.1);v.project(cam);const d=labels[id];
+  d.style.display=v.z<1?'':'none';d.style.transform=`translate(${(v.x+1)/2*W}px,${(1-v.y)/2*H}px) translate(-50%,-100%)`}
+ requestAnimationFrame(frame)}
+frame();
+}
+}
+</script>
+</body>
+</html>
