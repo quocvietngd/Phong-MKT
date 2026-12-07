@@ -1,27 +1,60 @@
 # Sản phẩm / Dịch vụ
-> Chủ sở hữu: Quân. Mỗi sản phẩm một mục. Cập nhật: 2026-12-07
-> Định hướng chung: chăm sóc sức khỏe toàn diện cho mẹ và bé.
+> Chủ sở hữu: Quân. Cập nhật: 2026-12-07
+> Nguồn: `tai-lieu/bang-gia/bang-gia-dich-vu-nora-care.pdf` (3 gói chăm sóc) và `tai-lieu/bang-gia/bang-gia-bao-mau-nora-care.pdf` (bảo mẫu — **bản áp dụng**, thay cho bảng bảo mẫu trong file thứ nhất).
+> Đơn vị: VNĐ / buổi. Cột "10/30/60 buổi" là giá mỗi buổi khi mua liệu trình đủ số buổi đó.
 
-## 1. Chăm sóc mẹ bầu
-- Dịch vụ cụ thể / gói: (chưa có)
-- Giá: (chưa có)
-- Điểm khác biệt (USP): (chưa có)
-- Khuyến mãi đang chạy: (không có)
-
-## 2. Chăm sóc mẹ sau sinh
-- Dịch vụ cụ thể / gói: (chưa có)
-- Giá: (chưa có)
-- Điểm khác biệt (USP): (chưa có)
-- Khuyến mãi đang chạy: (không có)
-
-## 3. Chăm sóc trẻ sơ sinh
-- Dịch vụ cụ thể / gói: (chưa có)
-- Giá: (chưa có)
-- Điểm khác biệt (USP): (chưa có)
-- Khuyến mãi đang chạy: (không có)
-
-## Hình thức phục vụ
+## Hình thức phục vụ & đội ngũ
 - **Cả tại nhà và tại cơ sở**
-- Đội ngũ chuyên môn: **bác sĩ, điều dưỡng, kỹ thuật viên**
+- Đội ngũ: **bác sĩ, điều dưỡng, kỹ thuật viên**
 
-> Bảng giá chi tiết: Giám đốc sẽ gửi (đang chờ). Chưa có thì ghi `[cần xác nhận giá]`, không tự bịa giá.
+## Ưu đãi chung
+- **Đăng ký gói từ 10 buổi trở lên**: bác sĩ thăm khám trực tiếp tại nhà 1–2 buổi; đội ngũ bác sĩ theo sát suốt quá trình sử dụng dịch vụ.
+- Thêm **Gội đầu dưỡng sinh**: phụ phí **100.000đ/buổi**.
+
+## 1. AN THAI DƯỠNG SẮC — chăm sóc mẹ bầu *(Quân suy luận theo tên gói, cần Giám đốc xác nhận)*
+| Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
+|---|---|---|---|---|---|
+| Cơ bản | 60 phút | 700.000 | 600.000 | 550.000 | 500.000 |
+| Nâng cao | 90 phút | 900.000 | 750.000 | 700.000 | 650.000 |
+| Cao cấp | 120 phút | 1.100.000 | 850.000 | 800.000 | 750.000 |
+
+## 2. HƯƠNG SẮC TÁI SINH — chăm sóc mẹ sau sinh *(suy luận theo tên gói, cần xác nhận)*
+| Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
+|---|---|---|---|---|---|
+| Cơ bản | 60 phút | 750.000 | 650.000 | 600.000 | 550.000 |
+| Nâng cao | 90 phút | 1.000.000 | 800.000 | 750.000 | 700.000 |
+| Cao cấp | 120 phút | 1.200.000 | 900.000 | 850.000 | 800.000 |
+
+## 3. NGỌC NHI AN LÀNH — chăm sóc trẻ sơ sinh *(suy luận theo tên gói, cần xác nhận)*
+| Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
+|---|---|---|---|---|---|
+| Cơ bản | 30 phút | 450.000 | 300.000 | 260.000 | 220.000 |
+| Nâng cao | 45 phút | 550.000 | 350.000 | 310.000 | 270.000 |
+| Cao cấp ★ (gói nổi bật) | 60 phút | 600.000 | 400.000 | 360.000 | 320.000 |
+
+## 4. BẢO MẪU TẠI NHÀ
+Thông điệp bảng giá: *"Thuê càng nhiều tiếng — giá mỗi tiếng càng ưu đãi."*
+
+**Giá cơ bản — ca ngày (08:00–18:00)**
+| Số tiếng | Giá/tiếng | Tổng |
+|---|---|---|
+| 4 | 160.000 | 640.000 |
+| 6 | 140.000 | 840.000 |
+| 8 | 130.000 | 1.040.000 |
+| 10 | 120.000 | 1.200.000 |
+| 12 | 110.000 | 1.320.000 |
+| 24 (trọn gói fulltime) | ~104.000 | 2.500.000 |
+
+**Phụ phí ngoài ca ngày (cộng dồn)**
+- Ca tối 18:00–22:00: +20.000đ/h
+- Ca đêm 22:00–08:00: +40.000đ/h
+- Cuối tuần (Thứ 7 & Chủ nhật): +20.000đ/h
+- Lễ / Tết: theo thỏa thuận khi đặt
+- Ví dụ: ca tối cuối tuần = +40.000đ/h
+- Gói 24h (2.500.000đ) đã gồm mọi ca, không phát sinh phụ phí.
+- Ăn ở cho bảo mẫu ở lại qua đêm: tính riêng theo thỏa thuận.
+
+## Chưa có (cần Giám đốc bổ sung)
+- Nội dung cụ thể từng gói (gồm những bước/liệu pháp gì; khác nhau giữa Cơ bản/Nâng cao/Cao cấp)
+- Điểm khác biệt (USP) so với đối thủ
+- Khuyến mãi đang chạy
