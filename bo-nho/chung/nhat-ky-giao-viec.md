@@ -1,0 +1,6 @@
+# Nhật ký giao việc
+> Chủ sở hữu: Quân. Mỗi nhiệm vụ một dòng.
+
+| Ngày | Nhiệm vụ | Người làm | File kết quả | Trạng thái |
+|---|---|---|---|---|
+| 2026-12-07 | Thành lập Phòng Marketing ảo (7 nhân viên + bộ nhớ) | Quân | CLAUDE.md, .claude/agents/ | Xong |
