@@ -11,21 +11,30 @@
 - **Đăng ký gói từ 10 buổi trở lên**: bác sĩ thăm khám trực tiếp tại nhà 1–2 buổi; đội ngũ bác sĩ theo sát suốt quá trình sử dụng dịch vụ.
 - Thêm **Gội đầu dưỡng sinh**: phụ phí **100.000đ/buổi**.
 
-## 1. AN THAI DƯỠNG SẮC — chăm sóc mẹ bầu *(Quân suy luận theo tên gói, cần Giám đốc xác nhận)*
+## Khác biệt giữa 3 cấp gói (Giám đốc xác nhận 2026-12-07)
+| Cấp | Mẹ bầu / Mẹ sau sinh | Trọng tâm |
+|---|---|---|
+| **Cơ bản** | 60 phút | Chỉ tập trung **massage body** |
+| **Nâng cao** | 90 phút | Massage body **+ chăm sóc vóc dáng và da** |
+| **Cao cấp** | 120 phút | Toàn bộ Nâng cao **+ chăm sóc kiến thức và tâm lý** (tư vấn, đồng hành tinh thần) |
+
+Số bước trong quy trình tăng dần theo cấp. Gói Ngọc Nhi An Lành (trẻ sơ sinh) có thời lượng 30/45/60 phút; nội dung từng cấp của gói bé (chưa có, cần Giám đốc bổ sung).
+
+## 1. AN THAI DƯỠNG SẮC — chăm sóc mẹ bầu
 | Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
 |---|---|---|---|---|---|
 | Cơ bản | 60 phút | 700.000 | 600.000 | 550.000 | 500.000 |
 | Nâng cao | 90 phút | 900.000 | 750.000 | 700.000 | 650.000 |
 | Cao cấp | 120 phút | 1.100.000 | 850.000 | 800.000 | 750.000 |
 
-## 2. HƯƠNG SẮC TÁI SINH — chăm sóc mẹ sau sinh *(suy luận theo tên gói, cần xác nhận)*
+## 2. HƯƠNG SẮC TÁI SINH — chăm sóc mẹ sau sinh
 | Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
 |---|---|---|---|---|---|
 | Cơ bản | 60 phút | 750.000 | 650.000 | 600.000 | 550.000 |
 | Nâng cao | 90 phút | 1.000.000 | 800.000 | 750.000 | 700.000 |
 | Cao cấp | 120 phút | 1.200.000 | 900.000 | 850.000 | 800.000 |
 
-## 3. NGỌC NHI AN LÀNH — chăm sóc trẻ sơ sinh *(suy luận theo tên gói, cần xác nhận)*
+## 3. NGỌC NHI AN LÀNH — chăm sóc trẻ sơ sinh
 | Gói | Thời gian | Niêm yết | 10 buổi | 30 buổi | 60 buổi |
 |---|---|---|---|---|---|
 | Cơ bản | 30 phút | 450.000 | 300.000 | 260.000 | 220.000 |
@@ -55,6 +64,6 @@ Thông điệp bảng giá: *"Thuê càng nhiều tiếng — giá mỗi tiếng
 - Ăn ở cho bảo mẫu ở lại qua đêm: tính riêng theo thỏa thuận.
 
 ## Chưa có (cần Giám đốc bổ sung)
-- Nội dung cụ thể từng gói (gồm những bước/liệu pháp gì; khác nhau giữa Cơ bản/Nâng cao/Cao cấp)
+- Chi tiết từng bước quy trình trong mỗi gói; nội dung 3 cấp của gói Ngọc Nhi An Lành
 - Điểm khác biệt (USP) so với đối thủ
 - Khuyến mãi đang chạy
