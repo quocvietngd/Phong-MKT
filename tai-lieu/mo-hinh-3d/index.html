@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday, warm and playful but tidy: a working studio seen through glass
-   IDEA a dollhouse cut-away of the Nora marketing room, with work packets flying between desks
+   IDEA a dollhouse cut-away of the agency marketing room, with work packets flying between desks
    PICTURE the live 3D room: 8 animal staff at desks around a glowing shared-memory crystal
    COLOUR Nora blush ground, plum ink and accent, peach for memory, deep plum at night
    TYPE Cormorant Garamond (Nora's thin serif) + Be Vietnam Pro
@@ -58,8 +58,9 @@ ol.steps li.done::before{background:var(--peach);color:#fff}
 </head>
 <body>
 <header>
-  <h1>Phòng Marketing Nora đang làm việc<small>Xoay, phóng to bằng chuột hoặc ngón tay. Bấm vào một nhân viên để xem việc của họ.</small></h1>
+  <h1>Agency Marketing đang làm việc<small>Xoay, phóng to bằng chuột hoặc ngón tay. Bấm vào một nhân viên để xem việc của họ.</small></h1>
   <div class="flows" role="group" aria-label="Chọn quy trình">
+    <button id="f-new" data-f="newp" aria-pressed="false">Dự án mới</button>
     <button id="f-camp" data-f="camp" aria-pressed="true">Chiến dịch mới</button>
     <button id="f-social" data-f="social" aria-pressed="false">Bài mạng xã hội</button>
     <button id="f-blog" data-f="blog" aria-pressed="false">Bài blog</button>
@@ -75,7 +76,7 @@ ol.steps li.done::before{background:var(--peach);color:#fff}
     <div class="card"><h3 style="margin-top:0">Quy trình đang chạy</h3><ol class="steps" id="steps"></ol></div>
     <div class="card" id="info"></div>
     <div class="card"><h3 style="margin-top:0">Cả bầy</h3><div class="roster" id="roster"></div>
-      <p class="note" style="margin-top:10px">Mũi tên sáng là việc được giao hoặc kết quả nộp lại. Viên pha lê ở giữa là bộ nhớ chung: ai cũng đọc trước khi làm và ghi lại sau khi xong.</p></div>
+      <p class="note" style="margin-top:10px">Mũi tên sáng là việc được giao hoặc kết quả nộp lại. Viên pha lê ở giữa là bộ nhớ: mỗi khách hàng có ngăn riêng, ai cũng đọc trước khi làm và ghi lại sau khi xong, không trộn dự án.</p></div>
   </aside>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -83,19 +84,20 @@ ol.steps li.done::before{background:var(--peach);color:#fff}
 <script>
 {
 const AG=[
- {id:'soi',name:'Sói Đầu Đàn',role:'Trưởng phòng · điều phối',type:'wolf',col:0x8f8b98,trait:'Dẫn dắt cả bầy: chững chạc, ngắn gọn, có trách nhiệm.',does:['Nhận việc từ Giám đốc, chia cho đúng người','Kiểm tra chất lượng, đúng phạm vi','Ghi quyết định và phản hồi vào bộ nhớ','Báo cáo Giám đốc'],not:['Không tự làm chuyên môn'],mem:'thuong-hieu.md, san-pham.md, quyet-dinh.md, nhat-ky-giao-viec.md'},
+ {id:'soi',name:'Sói Đầu Đàn',role:'Trưởng phòng · điều phối',type:'wolf',col:0x8f8b98,trait:'Dẫn dắt cả bầy: chững chạc, ngắn gọn, có trách nhiệm.',does:['Nhận việc, xác định dự án của khách hàng nào','Mở dự án mới, lấy brief','Chia việc cho đúng người','Kiểm tra chất lượng, đúng phạm vi','Ghi quyết định và phản hồi vào bộ nhớ','Báo cáo Giám đốc'],not:['Không tự làm chuyên môn'],mem:'Danh sách dự án; thương hiệu, sản phẩm, quyết định, nhật ký của từng dự án'},
  {id:'cu',name:'Cú Thông Thái',role:'Chiến lược & Insight',type:'owl',col:0x8a5a3c,trait:'Nhìn xa, quan sát kỹ, nói ít nhưng câu nào cũng có căn cứ.',does:['Nghiên cứu thị trường, đối thủ','Chân dung khách hàng, insight','Định vị, thông điệp, trụ cột nội dung','Khung chiến dịch, ngân sách tổng theo kênh'],not:['Viết bài','Thiết kế','Lịch đăng','Chạy quảng cáo'],mem:'khach-hang.md, doi-thu.md'},
  {id:'sonca',name:'Sơn Ca Mơ Mộng',role:'Content Writer',type:'bird',col:0xf0b93f,trait:'Câu chữ có nhạc điệu, chạm vào cảm xúc người đọc.',does:['Viết mọi văn bản: bài đăng, caption, blog','Kịch bản video, email, landing page','Ad copy, slogan, tên chiến dịch'],not:['Chọn chủ đề và lịch đăng','Nghiên cứu từ khóa','Thiết kế hình'],mem:'Sổ tay riêng: phản hồi của Giám đốc về câu chữ'},
  {id:'cong',name:'Công Điệu Đà',role:'Creative / Thiết kế',type:'peacock',col:0x1f7f8c,trait:'Mê cái đẹp, từng chi tiết màu sắc đều có chủ ý.',does:['Nhận diện hình ảnh: màu, font, phong cách','Brief thiết kế, moodboard, prompt ảnh AI','Storyboard video, mockup banner'],not:['Viết headline, caption chính','Chiến lược','Cấu hình quảng cáo'],mem:'Sổ tay riêng: nhận diện đã chốt'},
  {id:'tho',name:'Thỏ Tinh Nghịch',role:'Social Media',type:'rabbit',col:0xf4efec,trait:'Nhanh, lanh lợi, luôn đánh hơi thấy trend mới đầu tiên.',does:['Chiến lược từng kênh: Facebook, TikTok, Threads, Instagram','Lịch nội dung, định dạng, giờ đăng, hashtag','Quản lý cộng đồng, trả lời bình luận'],not:['Viết bài hoàn chỉnh','Thiết kế','Quảng cáo trả phí'],mem:'Sổ tay riêng: kênh và lịch đang chạy'},
  {id:'cao',name:'Cáo Tinh Ranh',role:'Performance Ads',type:'fox',col:0xe0733a,trait:'Tinh với con số, tìm đường ngắn nhất tới chuyển đổi.',does:['Cấu trúc chiến dịch Meta, TikTok, Google Ads','Đối tượng, ngân sách chi tiết, giá thầu','A/B test, tối ưu CPA và ROAS'],not:['Viết ad copy','Làm hình quảng cáo','Báo cáo tổng'],mem:'Sổ tay riêng: chiến dịch và bài học test'},
- {id:'rua',name:'Rùa Kiên Nhẫn',role:'SEO',type:'turtle',col:0x7da35a,trait:'Chậm mà chắc, leo từng bậc thứ hạng, về đích bền vững.',does:['Nghiên cứu từ khóa','SEO brief cho bài viết','Tối ưu website noracare.vn','Chấm điểm SEO bài đã viết'],not:['Viết bài','Chạy Google Ads'],mem:'Sổ tay riêng: bản đồ từ khóa'},
+ {id:'rua',name:'Rùa Kiên Nhẫn',role:'SEO',type:'turtle',col:0x7da35a,trait:'Chậm mà chắc, leo từng bậc thứ hạng, về đích bền vững.',does:['Nghiên cứu từ khóa','SEO brief cho bài viết','Tối ưu website của khách hàng','Chấm điểm SEO bài đã viết'],not:['Viết bài','Chạy Google Ads'],mem:'Sổ tay riêng: bản đồ từ khóa'},
  {id:'soc',name:'Sóc Tỉ Mỉ',role:'Data & Báo cáo',type:'squirrel',col:0xb5703f,trait:'Gom từng hạt dữ liệu, sắp xếp ngăn nắp, không sót con số nào.',does:['Bộ KPI và cách đo lường','Đọc số liệu, báo cáo tuần và tháng','Đánh giá hiệu quả từng kênh'],not:['Đổi chiến lược','Tối ưu quảng cáo cụ thể','Viết nội dung'],mem:'kpi-va-so-lieu.md'}
 ];
 const BY=Object.fromEntries(AG.map(a=>[a.id,a]));
 const FLOWS={
+ newp:{title:'nhận khách hàng mới, mở dự án',seq:[['cu','nghiên cứu ngành, đối thủ, chân dung khách hàng'],['soc','ước tính quy mô thị trường, KPI khởi đầu'],['cu','đề xuất định vị và hướng triển khai']]},
  camp:{title:'lên chiến dịch mới',seq:[['cu','chiến lược, khách hàng, thông điệp'],['soc','biến mục tiêu thành KPI'],['rua','bộ từ khóa cho website'],['tho','kế hoạch kênh và lịch đăng'],['sonca','viết bài, caption, kịch bản'],['cong','hình ảnh và video'],['cao','dựng chiến dịch quảng cáo']]},
- social:{title:'làm một bài mạng xã hội',seq:[['tho','chọn góc nội dung, định dạng, giờ đăng'],['sonca','viết caption theo giọng Nora'],['cong','thiết kế hình cho bài']]},
+ social:{title:'làm một bài mạng xã hội',seq:[['tho','chọn góc nội dung, định dạng, giờ đăng'],['sonca','viết caption theo giọng thương hiệu'],['cong','thiết kế hình cho bài']]},
  blog:{title:'viết một bài blog',seq:[['rua','lập SEO brief và từ khóa'],['sonca','viết bài theo brief'],['rua','chấm điểm SEO, đề xuất sửa']]},
  report:{title:'báo cáo tháng',seq:[['soc','tổng hợp số liệu, đánh giá KPI'],['cao','đề xuất tối ưu quảng cáo']]}
 };

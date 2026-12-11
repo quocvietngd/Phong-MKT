@@ -70,7 +70,7 @@ AOV (mẹ bầu/sau sinh/bé) = % mua liệu trình 10 buổi × giá gói 10 bu
 - Mỗi ca sinh = 1 mẹ bầu = 1 mẹ sau sinh = 1 trẻ sơ sinh = 1 gia đình có thể cần bảo mẫu. Bốn nhóm **chồng lên cùng một gia đình**. Vì vậy cộng doanh thu bốn dòng thì được, nhưng **không được cộng số người** thành "số khách".
 - AOV chỉ tính **giao dịch đầu tiên trong năm**, chưa tính mua lại hay khách chuyển từ dòng này sang dòng khác. Vì vậy SAM và SOM có thể đang hơi thấp so với thực tế.
 
-### 2.1 Giá trị gói tham chiếu (từ `bo-nho/chung/san-pham.md`)
+### 2.1 Giá trị gói tham chiếu (từ `du-an/nora-care/bo-nho/san-pham.md`)
 | Nhóm | Gói 10 buổi tham chiếu | Chi tiêu lẻ (2 buổi niêm yết) | Ghi chú |
 |---|---|---|---|
 | Mẹ bầu | An Thai Dưỡng Sắc Nâng cao 10 buổi = **7,5 triệu** | Cơ bản 2 × 700.000 = 1,4 triệu | Gói phù hợp nhất cho P1 |

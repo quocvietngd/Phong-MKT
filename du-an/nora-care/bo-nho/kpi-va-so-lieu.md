@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 
 ## KPI đề xuất — CHỜ GIÁM ĐỐC DUYỆT (Sóc Tỉ Mỉ, 2026-12-07)
-> Chưa áp dụng. Chi tiết và căn cứ: `cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md` (mục 5). Mục tiêu dựa trên SOM kịch bản cơ sở (nhiều [Giả định]), cần hiệu chỉnh sau 2–3 tháng có số thật.
+> Chưa áp dụng. Chi tiết và căn cứ: `du-an/nora-care/cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md` (mục 5). Mục tiêu dựa trên SOM kịch bản cơ sở (nhiều [Giả định]), cần hiệu chỉnh sau 2–3 tháng có số thật.
 
 | # | Chỉ số | Công thức | Mục tiêu đề xuất (12 tháng đầu) | Nguồn dữ liệu | Tần suất |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@
 |---|---|---|---|
 
 ## Số liệu thị trường nền (Sóc Tỉ Mỉ, 2026-12-07)
-> Lấy từ trích dẫn trong kết quả tìm kiếm, chưa mở được trang gốc. Nguồn đầy đủ: `cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md` (mục 1, 7).
+> Lấy từ trích dẫn trong kết quả tìm kiếm, chưa mở được trang gốc. Nguồn đầy đủ: `du-an/nora-care/cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md` (mục 1, 7).
 
 | Chỉ số | Hà Nội | TP.HCM | Năm | Nguồn |
 |---|---|---|---|---|

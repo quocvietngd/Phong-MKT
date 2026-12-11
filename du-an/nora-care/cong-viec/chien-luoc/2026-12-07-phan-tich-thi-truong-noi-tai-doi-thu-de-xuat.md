@@ -2,7 +2,7 @@
 > Người làm: Cú Thông Thái (chien-luoc) · Ngày: 2026-12-07 · Trạng thái: Bản đề xuất, chờ Giám đốc quyết các mục đánh dấu **[GĐ QUYẾT]**
 > Bản này **đào sâu** bản `2026-12-07-nen-tang-chien-luoc-nora-care.md`. Phần đã có (persona, định vị PA A, trụ cột nội dung) không viết lại, chỉ dẫn chiếu.
 > Ký hiệu: **[Nguồn n]** = dữ liệu web (danh sách ở mục 7) · **[Giả định]** = suy luận chưa kiểm chứng · **[Nhận định]** = kết luận rút từ dữ liệu · **[GĐ QUYẾT]** = cần Giám đốc quyết.
-> Quy mô thị trường do Sóc Tỉ Mỉ làm riêng (`cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md`). Bản này chỉ dẫn số của Sóc, không tự ước tính.
+> Quy mô thị trường do Sóc Tỉ Mỉ làm riêng (`du-an/nora-care/cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md`). Bản này chỉ dẫn số của Sóc, không tự ước tính.
 
 ---
 
@@ -75,7 +75,7 @@
 
 ### 2.1 Truy cập kênh của Nora
 - **noracare.vn** và **facebook.com/noracare.vn**: **không truy cập được** (lỗi DNS, mạng của phiên làm việc chặn domain). Mục này **chưa đánh giá** website và fanpage. Cần Sói Đầu Đàn hoặc Giám đốc gửi ảnh chụp, hoặc mở quyền truy cập domain cho phiên làm việc.
-- Phân tích dưới đây dựa trên 2 file PDF bảng giá và `bo-nho/chung/san-pham.md`.
+- Phân tích dưới đây dựa trên 2 file PDF bảng giá và `du-an/nora-care/bo-nho/san-pham.md`.
 
 ### 2.2 Cấu trúc danh mục
 ```
@@ -386,6 +386,6 @@ Toàn bộ hướng PA A và giá cao chỉ đứng được khi Nora **công b�
 18. Greenoly: Tìm người giữ trẻ tại TP.HCM. https://greenoly.vn/blogs/me-va-be/tim-nguoi-giu-tre-tai-tphcm-giai-phap-vang-cho-gia-dinh-hien-dai ; Toplist tắm bé Hà Nội (100.000đ/lần, 90.000đ từ 10 buổi, qua kết quả tìm kiếm). https://toplist.vn/top-list/dich-vu-tam-cho-em-be-tai-nha-tot-nhat-ha-noi-21698.htm
 19. Mytour: Chăm sóc sau sinh Thủ Đức (Care With Love 496.000đ/90 phút); Tắm bé Quận 7. https://mytour.vn/vi/blog/bai-viet/5-dich-vu-cham-soc-sau-sinh-hang-dau-tai-tp-thu-duc.html ; https://mytour.vn/vi/blog/bai-viet/5-dich-vu-tam-be-tai-nha-quan-7-uy-tin-va-tan-tam-mytour.html
 
-20. Sóc Tỉ Mỉ: Quy mô thị trường dịch vụ chăm sóc mẹ và bé, 2026-12-07 (`cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md`). Nguồn gốc trong file đó: MICS6 2020–2021 (sinh mổ), Báo cáo hộ tịch 2025 (tuổi mẹ khi sinh), Khảo sát mức sống 2025, Q&Me 2/2025, VietnamPlus (Hà Nội hỗ trợ 4 triệu)
+20. Sóc Tỉ Mỉ: Quy mô thị trường dịch vụ chăm sóc mẹ và bé, 2026-12-07 (`du-an/nora-care/cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md`). Nguồn gốc trong file đó: MICS6 2020–2021 (sinh mổ), Báo cáo hộ tịch 2025 (tuổi mẹ khi sinh), Khảo sát mức sống 2025, Q&Me 2/2025, VietnamPlus (Hà Nội hỗ trợ 4 triệu)
 
 *Ghi chú phương pháp:* Tìm kiếm ngày 2026-12-07. Không truy cập trực tiếp được noracare.vn, facebook.com, carewithlove.com.vn, maiaspacare.vn, mombycare.com, mytour.vn, fvhospital.com (lỗi DNS, mạng phiên làm việc chặn). Mọi số liệu đối thủ lấy từ đoạn trích kết quả tìm kiếm, chưa kiểm chứng trực tiếp trên trang gốc.

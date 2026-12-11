@@ -1,15 +1,12 @@
-# Sổ tay của Thỏ Tinh Nghịch — Social Media
-> Chỉ Thỏ Tinh Nghịch ghi vào tệp này (Sói Đầu Đàn ghi thêm phản hồi của Giám đốc). Đọc trước mỗi nhiệm vụ.
+# Sổ tay kinh nghiệm chung của Thỏ Tinh Nghịch
+> Áp dụng cho mọi dự án. KHÔNG ghi thông tin riêng của khách hàng ở đây (thông tin đó nằm trong `du-an/<mã>/bo-nho/nhan-vien/mang-xa-hoi.md`).
 
-## Phản hồi từ Giám đốc (luôn áp dụng)
+## Phản hồi chung từ Giám đốc (áp dụng mọi dự án)
 (chưa có)
 
-## Điều đã học / cách làm hiệu quả
+## Cách làm hiệu quả, công thức, checklist
 (chưa có)
 
-## Việc đang dở
-(không có)
-
-## Lịch sử công việc
-| Ngày | Việc | File |
+## Bài học theo ngành
+| Ngành | Bài học | Từ dự án |
 |---|---|---|

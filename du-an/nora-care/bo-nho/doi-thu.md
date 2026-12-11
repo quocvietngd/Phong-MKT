@@ -1,6 +1,6 @@
 # Đối thủ cạnh tranh
 > Chủ sở hữu: Cú Thông Thái (chien-luoc). Cập nhật kèm ngày.
-> Nguồn chi tiết và link: `cong-viec/chien-luoc/2026-12-07-nen-tang-chien-luoc-nora-care.md` (mục 2, 7) và `cong-viec/chien-luoc/2026-12-07-phan-tich-thi-truong-noi-tai-doi-thu-de-xuat.md` (mục 3, 7). Giá lấy qua **đoạn trích kết quả tìm kiếm**. Website và fanpage đối thủ bị chặn mạng, chưa xem trực tiếp. **Cần hỏi giá ẩn danh để kiểm chứng trước khi dùng cho quảng cáo so sánh.**
+> Nguồn chi tiết và link: `du-an/nora-care/cong-viec/chien-luoc/2026-12-07-nen-tang-chien-luoc-nora-care.md` (mục 2, 7) và `du-an/nora-care/cong-viec/chien-luoc/2026-12-07-phan-tich-thi-truong-noi-tai-doi-thu-de-xuat.md` (mục 3, 7). Giá lấy qua **đoạn trích kết quả tìm kiếm**. Website và fanpage đối thủ bị chặn mạng, chưa xem trực tiếp. **Cần hỏi giá ẩn danh để kiểm chứng trước khi dùng cho quảng cáo so sánh.**
 
 | Đối thủ | Định vị | Giá | Kênh chính | Điểm mạnh | Điểm yếu | Cập nhật |
 |---|---|---|---|---|---|---|

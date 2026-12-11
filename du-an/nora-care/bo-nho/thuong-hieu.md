@@ -40,4 +40,4 @@
 - Màu chính: hồng mận/hồng đậm (khoảng #B24E6B); màu phụ: hồng phấn nền (khoảng #FDEEEC), cam đào (khoảng #E58A74), hồng nhạt (khoảng #F0C9C2)
 - Font: tiêu đề serif mảnh, thanh lịch, viết hoa; nội dung sans-serif tròn, dễ đọc
 - Phong cách: nữ tính, dịu dàng, sang trọng, nhiều khoảng trắng
-- Tài liệu tham chiếu: `tai-lieu/bang-gia/`
+- Tài liệu tham chiếu: `du-an/nora-care/tai-lieu/bang-gia/`

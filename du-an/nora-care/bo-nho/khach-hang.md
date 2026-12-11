@@ -7,7 +7,7 @@
 - Khu vực: Hà Nội, TP. Hồ Chí Minh.
 
 ## Chân dung khách hàng (persona) — Cú Thông Thái, 2026-12-07
-> Trạng thái: **[Giả định]**, chưa xác thực bằng dữ liệu khách thật. Chi tiết đầy đủ ở `cong-viec/chien-luoc/2026-12-07-nen-tang-chien-luoc-nora-care.md` (mục 3).
+> Trạng thái: **[Giả định]**, chưa xác thực bằng dữ liệu khách thật. Chi tiết đầy đủ ở `du-an/nora-care/cong-viec/chien-luoc/2026-12-07-nen-tang-chien-luoc-nora-care.md` (mục 3).
 > Thứ tự ưu tiên: **P2 > P1 > P4 > P3**
 > Cập nhật 2026-12-07: P3 (bảo mẫu) vẫn xếp sau về **ưu tiên truyền thông**, nhưng dòng bảo mẫu được nâng lên **dòng doanh thu chiến lược thứ 2**, tăng trưởng theo nguồn người (vì chiếm ~44% SAM).
 
@@ -26,7 +26,7 @@
 - Nguồn cung giúp việc theo giờ ở HN/HCM thiếu. Cầu tăng ~40%/năm từ 2022 (vnbusiness.vn).
 - Mức sinh thấp (TP.HCM 1,51 con/phụ nữ năm 2025). Gia đình ít con nên có xu hướng chi nhiều hơn cho mỗi con [Nhận định].
 
-### Tín hiệu bổ sung (2026-12-07, từ Sóc Tỉ Mỉ `cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md` và Cú Thông Thái `cong-viec/chien-luoc/2026-12-07-phan-tich-thi-truong-noi-tai-doi-thu-de-xuat.md`)
+### Tín hiệu bổ sung (2026-12-07, từ Sóc Tỉ Mỉ `du-an/nora-care/cong-viec/phan-tich/2026-12-07-quy-mo-thi-truong-me-va-be.md` và Cú Thông Thái `du-an/nora-care/cong-viec/chien-luoc/2026-12-07-phan-tich-thi-truong-noi-tai-doi-thu-de-xuat.md`)
 - **Tuổi trung bình của mẹ khi sinh (2025):** Hà Nội 29,6, TP.HCM 30,0 (cao nhất cả nước), cả nước 28,7 (Báo cáo hộ tịch 2025). Khớp với persona 28–38 tuổi.
 - **Sinh mổ:** nhóm giàu nhất 44,2%, sinh ở cơ sở tư nhân 48,6% (MICS 2020–2021). Cả nước 37% (2022). → **40–50% khách mục tiêu có thể sinh mổ** [Nhận định của Sóc Tỉ Mỉ]. Đây là nhóm lo nhất về an toàn, cần sản phẩm chăm sóc mẹ sinh mổ (tùy giấy phép).
 - **Khả năng chi trả:** khách đủ sức chi theo giá Nora thuộc nhóm **10–20% hộ thu nhập cao nhất**. Ở Hà Nội, nhóm 20% cao nhất có ~16,1 triệu/người/tháng (Khảo sát mức sống 2025). Gói 9 triệu bằng ~26% thu nhập tháng của một hộ 35 triệu.
