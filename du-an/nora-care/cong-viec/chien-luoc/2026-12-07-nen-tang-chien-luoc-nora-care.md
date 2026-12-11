@@ -1,6 +1,6 @@
 # Nền tảng chiến lược Nora Care
-> Người làm: Khôi (chien-luoc) · Ngày: 2026-12-07 · Trạng thái: Bản đề xuất, chờ Giám đốc chốt định vị
-> Ký hiệu: **[Nguồn n]** = dữ liệu web (danh sách nguồn ở cuối) · **[Giả định]** = suy luận chưa kiểm chứng · **[Nhận định]** = kết luận của Khôi rút ra từ dữ liệu
+> Người làm: Cú Thông Thái (chien-luoc) · Ngày: 2026-12-07 · Trạng thái: Bản đề xuất, chờ Giám đốc chốt định vị
+> Ký hiệu: **[Nguồn n]** = dữ liệu web (danh sách nguồn ở cuối) · **[Giả định]** = suy luận chưa kiểm chứng · **[Nhận định]** = kết luận của Cú Thông Thái rút ra từ dữ liệu
 
 ---
 
@@ -38,18 +38,18 @@
 **[Nhận định] Vị trí giá:** Gói mẹ của Nora đắt hơn khoảng **2,5–5 lần** so với spa đại trà và **ngang dịch vụ tại nhà của bệnh viện** (FV). Gói bé Cơ bản lẻ (450.000đ) đắt hơn mặt bằng tắm bé, nhưng **mua liệu trình 10 buổi thì về 300.000đ, ngang thị trường**. Kết luận: khách so Nora với **bệnh viện** thì Nora cạnh tranh được. Khách so với **spa** thì Nora thua về giá. Định vị phải kéo khung so sánh về phía bệnh viện.
 
 ### 1.3 Quy mô thị trường
-Chưa có số liệu đáng tin về số ca sinh/năm và quy mô thị trường dịch vụ mẹ và bé tại Hà Nội và TP.HCM. **Không ước tính để tránh bịa số.** Mai (phan-tich) hoặc Giám đốc có thể lấy Niên giám thống kê của 2 thành phố (số trẻ đăng ký khai sinh) nếu cần ước tính quy mô.
+Chưa có số liệu đáng tin về số ca sinh/năm và quy mô thị trường dịch vụ mẹ và bé tại Hà Nội và TP.HCM. **Không ước tính để tránh bịa số.** Sóc Tỉ Mỉ (phan-tich) hoặc Giám đốc có thể lấy Niên giám thống kê của 2 thành phố (số trẻ đăng ký khai sinh) nếu cần ước tính quy mô.
 
 ---
 
 ## 2. Đối thủ tiêu biểu
-> Toàn bộ dữ liệu đối thủ lấy từ trang xếp hạng (toplist/mytour) hoặc trang chính thức qua kết quả tìm kiếm. Khôi **chưa truy cập trực tiếp** được website/fanpage của đối thủ (mạng phiên làm việc chặn các domain này). Cần kiểm tra lại fanpage và giá thực tế trước khi dùng cho quảng cáo so sánh.
+> Toàn bộ dữ liệu đối thủ lấy từ trang xếp hạng (toplist/mytour) hoặc trang chính thức qua kết quả tìm kiếm. Cú Thông Thái **chưa truy cập trực tiếp** được website/fanpage của đối thủ (mạng phiên làm việc chặn các domain này). Cần kiểm tra lại fanpage và giá thực tế trước khi dùng cho quảng cáo so sánh.
 
 | # | Đối thủ | Khu vực | Loại | Định vị (theo cách họ tự giới thiệu) | Giá tham khảo | Kênh (đã thấy) | Điểm mạnh | Điểm yếu / khoảng trống cho Nora |
 |---|---|---|---|---|---|---|---|---|
 | 1 | **Mama Maia Spa** (maiaspacare.vn) | Hà Nội (Cầu Giấy) | Spa mẹ bầu/sau sinh, tắm bé | Spa chăm bầu và trị liệu hàng đầu Hà Nội. Tự nhận phục vụ "hơn 300.000 mẹ", có khách người nổi tiếng (chưa kiểm chứng) [Nguồn 10] | Từ 99.000đ/buổi bầu | Website, trang xếp hạng, có nguồn nói họ có dịch vụ tại nhà | Nhận diện cao, giá vào cửa rất thấp, nhiều gói | Bán bằng giá, chuyên môn y khoa không rõ. Thông tin mâu thuẫn (spa hay dịch vụ tại nhà) |
 | 2 | **EvaCare** | HN + HCM + tỉnh (≥9 chi nhánh) | Chuỗi spa massage bầu/sau sinh/tắm bé | Massage bầu với liệu trình "từ Nhật Bản" [Nguồn 13] | Chưa tìm được | Trang xếp hạng, chuỗi cơ sở | Quy mô chuỗi, có mặt ở cả 2 thành phố như Nora | Hình ảnh chuỗi spa, không thấy nhấn vào bác sĩ |
-| 3 | **Care With Love** | TP.HCM (~6 cơ sở) | Chăm mẹ và bé tại nhà, có cả chăm bé theo giờ | Gói tắm bé tại nhà (tắm, vệ sinh rốn, massage, hơ lá trầu), chăm bé theo giờ, chăm mẹ bầu/sau sinh. Có bảng giá trên web, nhiều combo và khuyến mãi [Nguồn 14] | Có công bố trên web (Khôi chưa xem được) | Website, trang xếp hạng | **Danh mục gần Nora nhất** (mẹ + bé + trông bé theo giờ). Giá minh bạch, nhiều combo | Không thấy yếu tố bác sĩ. Chỉ ở TP.HCM |
+| 3 | **Care With Love** | TP.HCM (~6 cơ sở) | Chăm mẹ và bé tại nhà, có cả chăm bé theo giờ | Gói tắm bé tại nhà (tắm, vệ sinh rốn, massage, hơ lá trầu), chăm bé theo giờ, chăm mẹ bầu/sau sinh. Có bảng giá trên web, nhiều combo và khuyến mãi [Nguồn 14] | Có công bố trên web (Cú Thông Thái chưa xem được) | Website, trang xếp hạng | **Danh mục gần Nora nhất** (mẹ + bé + trông bé theo giờ). Giá minh bạch, nhiều combo | Không thấy yếu tố bác sĩ. Chỉ ở TP.HCM |
 | 4 | **Vinmec – VinNest** | Hệ thống Vinmec (chưa rõ cơ sở nào tại HN/HCM đang có) | Ở cữ tại bệnh viện | Ở cữ toàn diện: gói 3/5/7/15 ngày, chăm bé 24/24 (massage, thay tã, tắm, giáo dục sớm), phòng riêng cho mẹ [Nguồn 3] | Không công bố | Website Vinmec, gói thai sản | Thương hiệu y khoa mạnh, khách sinh tại Vinmec sẵn có | Phải ở bệnh viện, ngắn ngày. Không theo được mẹ về nhà và bé lớn lên |
 | 5 | **FV Healthcare at Home** | TP.HCM | Bệnh viện chăm sóc tại nhà | Chăm sóc mẹ và bé tại nhà theo gói nhiều lần, giá theo khu vực [Nguồn 11] | 5 lần: ~4,44–5,94 triệu (2023, khu vực 3) | Website FV | Uy tín bệnh viện quốc tế, đội ngũ y tế | Thiên về chăm sóc y tế (vết thương, cắt chỉ). Ít yếu tố thư giãn, làm đẹp, cảm xúc. Không có bảo mẫu |
 | 6 | **Trung tâm ở cữ BVĐK Hồng Ngọc** | Hà Nội | Ở cữ lưu trú | "An toàn chuẩn y khoa, nghỉ dưỡng chuẩn khách sạn", 18 phòng, hỗ trợ y tế 24/24 [Nguồn 4] | Chưa công bố | Báo chí | Định vị y khoa cộng sang trọng, đánh đúng nhóm khách cao cấp | Ít phòng, phải rời nhà. Chưa xác nhận đã khai trương |
@@ -146,9 +146,9 @@ Chưa có số liệu đáng tin về số ca sinh/năm và quy mô thị trư�
 - **Lợi ích xã hội/tự thể hiện:** "Mình chăm vợ/con/bản thân đúng cách, hiện đại."
 - **Bằng chứng (reason to believe):** Đội ngũ có chuyên môn (cần hồ sơ thật). Bác sĩ theo sát suốt liệu trình. Có cơ sở thật ở 2 thành phố. Một đầu mối cho cả hành trình.
 
-### 4.5 Thông điệp chủ đạo (đề xuất ý; câu chữ cuối do Lan hoàn thiện)
+### 4.5 Thông điệp chủ đạo (đề xuất ý; câu chữ cuối do Sơn Ca Mơ Mộng hoàn thiện)
 - **Ý lõi:** *Có Nora ở bên, mẹ được nghỉ, bé được nâng niu, cả nhà an tâm.*
-- Hướng tagline để Lan phát triển: "Nora ở bên, mẹ an lòng" / "Chăm mẹ, nâng niu con, ngay tại nhà".
+- Hướng tagline để Sơn Ca Mơ Mộng phát triển: "Nora ở bên, mẹ an lòng" / "Chăm mẹ, nâng niu con, ngay tại nhà".
 - Thông điệp theo persona:
   - P1 mẹ bầu: "Chăm sóc thai kỳ nhẹ nhàng, có bác sĩ đồng hành, ngay tại nhà."
   - P2 mẹ sau sinh: "Lần này, đến lượt mẹ được chăm."
@@ -187,7 +187,7 @@ Chưa có số liệu đáng tin về số ca sinh/năm và quy mô thị trư�
 
 ## 6. Rủi ro và điều cần làm rõ
 1. **Pháp lý chuyên môn:** loại giấy phép của cơ sở, chứng chỉ hành nghề của bác sĩ/điều dưỡng. Điều này quyết định có được dùng thông điệp "bác sĩ", "y tế" hay không.
-2. **Chính sách quảng cáo sức khỏe** trên Meta, TikTok, Google: Dũng kiểm tra trước khi chạy.
+2. **Chính sách quảng cáo sức khỏe** trên Meta, TikTok, Google: Cáo Tinh Ranh kiểm tra trước khi chạy.
 3. Dữ liệu đối thủ còn mỏng (chưa vào được fanpage/website). Cần kiểm tra lại giá thực tế bằng cách hỏi giá ẩn danh.
 4. Persona chưa xác thực bằng dữ liệu khách thật.
 
@@ -197,7 +197,7 @@ Chưa có số liệu đáng tin về số ca sinh/năm và quy mô thị trư�
 1. Tuổi Trẻ: Mức sinh 1,51 con/phụ nữ, TP.HCM nâng chất lượng dân số. https://tuoitre.vn/muc-sinh.html ; VnExpress: Mức sinh tại TP HCM tăng. https://vnexpress.net/muc-sinh-tai-tp-hcm-tang-4998887.html
 2. VnExpress: Mức sinh Việt Nam giảm sâu. https://vnexpress.net/muc-sinh-viet-nam-giam-sau-5147073.html ; Báo Đầu tư: báo cáo hộ tịch. https://baodautu.vn/lan-dau-cong-bo-bao-cao-ve-ho-tich-lam-ro-buc-tranh-sinh-tu-va-ket-hon-d273302.html
 3. Vinmec: VinNest – Dịch vụ ở cữ toàn diện. https://www.vinmec.com/vie/san-pham-dich-vu/vinnest-dich-vu-o-cu-toan-dien
-4. VOV: Sắp khai trương Trung tâm ở cữ chuẩn y khoa tại Hà Nội. https://vov.vn/suc-khoe/sap-khai-truong-trung-tam-o-cu-chuan-y-khoa-tai-ha-noi-post1329496.vov ; Tiền Phong (cùng nội dung). https://tienphong.vn/sap-khai-truong-trung-tam-o-cu-chuan-y-khoa-tai-ha-noi-post1873229.tpo
+4. VOV: Sắp khai trương Trung tâm ở cữ chuẩn y khoa tại Hà Nội. https://vov.vn/suc-khoe/sap-khai-truong-trung-tam-o-cu-chuan-y-khoa-tai-ha-noi-post1329496.vov ; Tiền Rùa Kiên Nhẫn (cùng nội dung). https://tienphong.vn/sap-khai-truong-trung-tam-o-cu-chuan-y-khoa-tai-ha-noi-post1873229.tpo
 5. BVĐK Tâm Anh: Băng huyết sau sinh con 15 ngày. https://tamanhhospital.vn/tin-tuc/bang-huyet-sau-sinh-con-15-ngay/
 6. VnBusiness: Khủng hoảng nguồn cung giúp việc gia đình tại đô thị. https://vnbusiness.vn/an-sinh/khung-hoang-nguon-cung-giup-viec-gia-dinh-tai-do-thi-cau-vuot-cung-gia-thue-tang-manh-1111384.html
 7. Znews: Vợ chồng TP.HCM chi 48 triệu/tháng thuê bảo mẫu. https://znews.vn/vo-chong-tphcm-luc-duc-vi-chi-48-trieuthang-thue-bao-mau-day-con-post1557213.html
@@ -205,7 +205,7 @@ Chưa có số liệu đáng tin về số ca sinh/năm và quy mô thị trư�
 9. Toplist: Dịch vụ tắm bé sơ sinh tại nhà ở Hải Phòng (nhắc EvaCare và giá tắm bé ~120.000đ của một bệnh viện). https://toplist.vn/top-list/dich-vu-tam-be-so-sinh-tai-nha-tot-nhat-o-hai-phong-43369.htm
 10. Mytour: Top spa cho mẹ bầu tại Hà Nội (Mama Maia). https://mytour.vn/en/blog/bai-viet/top-7-best-spas-for-expecting-mothers-in-hanoi.html ; Toplist: Spa bà bầu Hà Nội. https://toplist.vn/top-list/spa-danh-cho-ba-bau-tot-nhat-tai-ha-noi-26935.htm
 11. FV Hospital: Bảng giá tham khảo dịch vụ chăm sóc mẹ và bé tại nhà, 02/2023. https://www.fvhospital.com/wp-content/uploads/2023/02/reference-price-for-fv-healthcare-at-home-service-for-mom-baby-feb-2023.pdf
-12. Báo Hà Tĩnh: "Hái" tiền từ dịch vụ chăm sóc sau sinh. https://baohatinh.vn/hai-tien-tu-dich-vu-cham-soc-sau-sinh-post116820.html
+12. Báo Thỏ Tinh Nghịch Tĩnh: "Hái" tiền từ dịch vụ chăm sóc sau sinh. https://baohatinh.vn/hai-tien-tu-dich-vu-cham-soc-sau-sinh-post116820.html
 13. Toplist: Massage bà bầu Hà Nội / TP.HCM. https://toplist.vn/top-list/dia-chi-massage-chat-luong-nhat-cho-ba-bau-tai-ha-noi-25733.htm ; https://toplist.vn/top-list/dich-vu-massage-cho-me-bau-uy-tin-va-chat-luong-nhat-tp-hcm-42035.htm
 14. Toplist: Dịch vụ chăm sóc mẹ và bé tại Tân Bình. https://toplist.vn/top-list/dich-vu-cham-soc-me-va-be-uy-tin-chuyen-nghiep-nhat-tai-tan-binh-tphcm-59824.htm ; Mytour: Tắm bé tại nhà Quận 7. https://mytour.vn/vi/blog/bai-viet/5-dich-vu-tam-be-tai-nha-quan-7-uy-tin-va-tan-tam-mytour.html
 15. bTaskee: Child care service. https://www.btaskee.work/en-VN/child-care-service
