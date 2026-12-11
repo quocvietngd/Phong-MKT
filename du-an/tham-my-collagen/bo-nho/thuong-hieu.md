@@ -5,12 +5,14 @@
 ## Thông tin doanh nghiệp
 - Tên thương hiệu: (chưa có)
 - Ngành: Thẩm mỹ — dịch vụ cân chỉnh khuôn mặt "baby" bằng phương pháp tăng sinh collagen
-- Thị trường / khu vực: (chưa có)
+- Thị trường / khu vực: Hà Nội và TP.HCM
+- Loại hình: **cơ sở có giấy phép y tế** (Giám đốc xác nhận 2026-12-11); dịch vụ có tiêm
+- Định hướng thương hiệu: **cao cấp**
 - Kênh đang dùng: (chưa có)
 - Website, fanpage, liên hệ: (chưa có)
 
 ## Phạm vi agency nhận làm cho khách hàng này
-(chưa có — ví dụ: chiến lược, nội dung mạng xã hội, quảng cáo, SEO, báo cáo)
+Marketing đa kênh, đa nền tảng (chiến lược, nội dung, quảng cáo, chăm sóc khách cũ). Chi tiết phạm vi: (chưa chốt)
 
 ## Định vị & thông điệp chủ đạo
 (chưa có)
