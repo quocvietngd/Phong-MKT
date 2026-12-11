@@ -7,3 +7,4 @@
 | 2026-12-07 | Mọi tài liệu lưu trên GitHub (cloud), không lưu trên máy |
 | 2026-12-07 | Không bịa số liệu; giả định phải đánh dấu rõ |
 | 2026-12-11 | Phòng hoạt động như agency đa ngành, mỗi khách hàng là một dự án |
+| 2026-12-11 | Tên agency: ANI Agency |

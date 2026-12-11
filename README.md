@@ -1,4 +1,4 @@
-# Agency Marketing ảo
+# ANI Agency — Agency Marketing ảo
 
 Phòng marketing hoạt động như một **agency**: nhận dự án của bất kỳ khách hàng, ngành nghề nào. Mỗi vị trí là một agent (nhân viên) có vai trò, tính cách và phạm vi riêng, không chồng chéo. Mỗi khách hàng có bộ nhớ riêng, nên giao việc mới không phải nhắc lại và thông tin giữa các khách hàng không bị trộn.
 

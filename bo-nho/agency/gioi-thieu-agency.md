@@ -1,8 +1,8 @@
-# Về agency
+# Về ANI Agency
 > Chủ sở hữu: Sói Đầu Đàn. Mọi nhân viên đọc trước mọi việc.
 
 - Mô hình: phòng marketing hoạt động như một **agency**, nhận dự án của bất kỳ ngành nào.
-- Tên agency: (chưa có)
+- Tên agency: **ANI Agency**
 - Người giao việc và duyệt: **Giám đốc**
 - Dịch vụ cung cấp: chiến lược & nghiên cứu thị trường, nội dung, thiết kế, mạng xã hội, quảng cáo trả phí, SEO, đo lường & báo cáo.
 
